@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="description" content="OnamPedia - Joyful Celebration of Kerala's Harvest Festival with Happy Colors, Vibrant Culture, Food, Dance & More!" />
-    <title>OnamPedia | Joyful Onam Encyclopedia</title>
+    <meta name="description" content="10 Days of Onam - Complete Guide to Atham, Chithira, Chodhi, Vishakam, Anizham, Thriketa, Moolam, Pooradam, Uthradam, Thiruvonam." />
+    <title>10 Days of Onam | OnamPedia</title>
 
     <!-- SEO & Open Graph -->
-    <meta property="og:title" content="OnamPedia - Happy Onam Festival Guide" />
-    <meta property="og:description" content="Celebrate Onam with bright colors, Pookalam, Sadhya, Dances, Boat Races, Videos & More!" />
-    <meta property="og:image" content="https://onampedia.com/assets/hero-happy-onam.jpg" /> <!-- Updated -->
-    <meta property="og:url" content="https://onampedia.com" />
+    <meta property="og:title" content="10 Days of Onam - Full Calendar & Guide" />
+    <meta property="og:description" content="Explore all 10 days of Onam: from Atham’s first Pookalam to Thiruvonam’s grand Sadhya. Click each day to learn rituals, Pookalam, and traditions!" />
+    <meta property="og:image" content="https://onampedia.com/assets/10days-hero.jpg" />
+    <meta property="og:url" content="https://onampedia.com/days/index.html" />
     <meta name="twitter:card" content="summary_large_image" />
 
     <!-- Favicon -->
-    <link rel="icon" href="pic/icons/favicon.ico" type="image/x-icon"/> <!-- Update if you add a favicon -->
+    <link rel="icon" href="../pic/icons/favicon.ico" type="image/x-icon"/> <!-- Update if you add a favicon -->
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
@@ -22,10 +22,7 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 
-    <!-- Algolia Search CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-theme-classic@2.0.0/dist/theme.min.css"/>
-
-    <!-- Custom CSS -->
+    <!-- Custom CSS - Happy Onam Style -->
     <style>
         :root {
             --sunshine-yellow: #FFD60A;
@@ -41,48 +38,23 @@
             --dark-text: #2D1B3D;
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: 'Quicksand', sans-serif;
             background: linear-gradient(135deg, #FFF8E1, #E8F5E9);
             color: var(--dark-text);
             line-height: 1.8;
-            overflow-x: hidden;
         }
-        h1, h2, h3, h4, h5 {
+
+        h1, h2, h3, h4 {
             font-family: 'Fredoka One', cursive;
             color: var(--dark-text);
-            text-shadow: 2px 2px 8px rgba(255, 215, 10, 0.2);
         }
-
-        /* Bubbles */
-        .bubbles { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
-        .bubble { position: absolute; background: radial-gradient(circle, rgba(255,255,255,0.8), transparent); border-radius: 50%; animation: float 6s infinite ease-in-out; opacity: 0.7; }
-        @keyframes float { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-20px) rotate(5deg); } }
-
-        /* Header with Your Background Image */
-        header {
-            background: linear-gradient(45deg, 
-                var(--sunshine-yellow), 
-                var(--mango-orange), 
-                var(--lotus-pink), 
-                var(--peacock-green), 
-                var(--sky-blue), 
-                var(--lavender-purple)
-            );
-            background-size: 300% 300%, cover;
-            background-blend-mode: overlay;
-            background-position: center;
-            background-repeat: no-repeat;
-            animation: rainbow 15s ease infinite;
-            color: white;
-            position: relative;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            overflow: hidden;
-        }
-        @keyframes rainbow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
 
         /* Navigation */
         nav {
@@ -96,6 +68,7 @@
             box-shadow: 0 10px 30px rgba(255, 159, 28, 0.2);
             border-bottom: 4px solid var(--sunshine-yellow);
         }
+
         .nav-container {
             display: flex;
             justify-content: space-between;
@@ -103,201 +76,441 @@
             max-width: 1400px;
             margin: 0 auto;
         }
-        .logo { font-size: 2rem; font-weight: 700; color: var(--mango-orange); text-decoration: none; display: flex; align-items: center; gap: 12px; }
-        .logo i { color: var(--peacock-green); animation: pulse 2s infinite; }
-        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
-        .nav-links { display: flex; gap: 2rem; list-style: none; }
-        .nav-links a { color: var(--dark-text); text-decoration: none; font-weight: 600; font-size: 1.1rem; padding: 0.5rem 1rem; border-radius: 50px; transition: all 0.3s; position: relative; }
-        .nav-links a:hover { background: var(--sunshine-yellow); color: white; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(255, 215, 10, 0.4); }
-        .mobile-menu { display: none; font-size: 1.8rem; color: var(--mango-orange); cursor: pointer; }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--mango-orange);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo i {
+            color: var(--peacock-green);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--dark-text);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            transition: all 0.3s;
+        }
+
+        .nav-links a:hover {
+            background: var(--sunshine-yellow);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 215, 10, 0.4);
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.8rem;
+            color: var(--mango-orange);
+            cursor: pointer;
+        }
 
         /* Hero Section */
         .hero {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
+            background: linear-gradient(45deg, var(--sky-blue), var(--lavender-purple), var(--peacock-green), var(--mango-orange));
+            background-size: 300% 300%;
+            animation: rainbow 15s ease infinite;
+            color: white;
+            padding: 120px 5% 80px;
             text-align: center;
-            padding: 0 5%;
-            max-width: 1200px;
-            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
         }
+
+        @keyframes rainbow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
         .hero h1 {
-            font-size: 5rem;
+            font-size: 4.2rem;
             margin-bottom: 1rem;
-            color: var(--white);
-            text-shadow: 0 0 10px var(--sunshine-yellow), 0 0 20px var(--mango-orange), 0 0 30px rgba(255, 159, 28, 0.5);
+            background: linear-gradient(45deg, white, #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
             animation: bounce 2s infinite;
         }
-        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-        .hero p { font-size: 1.4rem; max-width: 800px; margin-bottom: 2rem; color: white; text-shadow: 1px 1px 5px rgba(0,0,0,0.3); font-weight: 500; }
-        .search-container { position: relative; width: 100%; max-width: 750px; margin: 2.5rem 0; animation: slideIn 1s ease-out; }
-        @keyframes slideIn { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
-        #search-input { width: 100%; padding: 1.2rem 2rem; font-size: 1.2rem; border: none; border-radius: 50px; outline: none; box-shadow: 0 15px 35px rgba(255, 159, 28, 0.3); background: white; font-family: 'Quicksand', sans-serif; }
-        .search-btn { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: linear-gradient(45deg, var(--peacock-green), var(--sky-blue)); color: white; border: none; padding: 1rem 2rem; border-radius: 50px; cursor: pointer; font-weight: 700; font-size: 1.1rem; transition: all 0.3s; display: flex; align-items: center; gap: 8px; }
-        .search-btn:hover { background: linear-gradient(45deg, var(--sky-blue), var(--peacock-green)); transform: translateY(-50%) scale(1.05); box-shadow: 0 10px 25px rgba(6, 255, 165, 0.4); }
-        .cta-buttons { display: flex; gap: 1.5rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem; margin-bottom: 3rem; }
-        .btn { padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 1.1rem; display: inline-flex; align-items: center; gap: 12px; transition: all 0.3s; box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
-        .btn-primary { background: linear-gradient(45deg, var(--sunshine-yellow), var(--mango-orange)); color: white; }
-        .btn-primary:hover { transform: translateY(-5px) scale(1.05); box-shadow: 0 15px 30px rgba(255, 215, 10, 0.4); }
-        .btn-secondary { background: white; color: var(--mango-orange); border: 3px solid var(--lotus-pink); }
-        .btn-secondary:hover { background: var(--lotus-pink); color: white; transform: translateY(-5px); }
 
-        /* Quick Facts */
-        .quick-facts {
-            background: var(--light-cream);
-            padding: 4rem 5%;
-            margin: -80px auto 0;
-            border-radius: 30px;
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-weight: 500;
+        }
+
+        .breadcrumb {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            font-size: 1rem;
+        }
+
+        .breadcrumb a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.9;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .breadcrumb span {
+            opacity: 0.7;
+        }
+
+        /* Main Content */
+        .container {
             max-width: 1300px;
-            box-shadow: 0 20px 50px rgba(255, 159, 28, 0.2);
-            position: relative;
-            z-index: 10;
-            border: 5px dashed var(--sunshine-yellow);
+            margin: 3rem auto;
+            padding: 0 5%;
         }
-        .facts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; text-align: center; }
-        .fact-card { background: white; padding: 2.5rem 1.5rem; border-radius: 25px; box-shadow: 0 15px 30px rgba(255, 111, 97, 0.2); transition: all 0.4s; border: 3px solid transparent; }
-        .fact-card:hover { transform: translateY(-15px) rotate(2deg); border-color: var(--peacock-green); box-shadow: 0 25px 50px rgba(6, 255, 165, 0.3); }
-        .fact-card i { font-size: 3rem; margin-bottom: 1rem; background: linear-gradient(45deg, var(--mango-orange), var(--lotus-pink)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .fact-card h3 { font-size: 1.5rem; margin-bottom: 0.8rem; color: var(--dark-text); }
-        .fact-card p { color: #555; font-weight: 500; }
 
-        /* Media Carousel */
-        .media-carousel {
-            padding: 6rem 5%;
-            background: linear-gradient(to bottom, #FFF8E1, #E8F5E9);
+        .section-title {
+            font-size: 2.8rem;
             text-align: center;
+            margin: 3rem 0 2rem;
+            background: linear-gradient(45deg, var(--sky-blue), var(--lavender-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
-        .carousel-grid {
+
+        /* 10 Days Grid */
+        .days-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 2.5rem;
-            max-width: 1400px;
-            margin: 0 auto;
+            margin: 4rem 0;
         }
-        .carousel-card {
+
+        .day-card {
             background: white;
-            border-radius: 25px;
+            border-radius: 30px;
             overflow: hidden;
             box-shadow: 0 20px 40px rgba(255, 159, 28, 0.15);
             transition: all 0.4s;
+            border: 4px solid transparent;
             position: relative;
         }
-        .carousel-card:hover { transform: translateY(-10px); box-shadow: 0 30px 60px rgba(255, 215, 10, 0.3); }
-        .carousel-card img {
+
+        .day-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
             width: 100%;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 20px;
+            height: 10px;
+            background: linear-gradient(90deg, 
+                var(--sunshine-yellow), 
+                var(--mango-orange), 
+                var(--lotus-pink), 
+                var(--peacock-green)
+            );
+        }
+
+        .day-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            border-color: var(--mango-orange);
+            box-shadow: 0 30px 60px rgba(255, 159, 28, 0.3);
+        }
+
+        .day-header {
+            background: linear-gradient(135deg, var(--light-cream), #E8F5E9);
+            padding: 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .day-number {
+            position: absolute;
+            top: -20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: var(--mango-orange);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            box-shadow: 0 8px 20px rgba(255, 159, 28, 0.3);
+        }
+
+        .day-title {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: var(--mango-orange);
+        }
+
+        .day-subtitle {
+            font-size: 1rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .day-body {
+            padding: 2rem;
+        }
+
+        .day-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(45deg, var(--peacock-green), var(--sky-blue));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2rem;
+            color: white;
+            box-shadow: 0 10px 25px rgba(6, 255, 165, 0.3);
+        }
+
+        .day-body p {
+            color: #555;
+            margin-bottom: 1.2rem;
+            font-size: 0.95rem;
+        }
+
+        .day-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 1rem 0;
+            justify-content: center;
+        }
+
+        .highlight-tag {
+            background: var(--sunshine-yellow);
+            color: var(--dark-text);
+            padding: 0.4rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .day-link {
+            display: block;
+            text-align: center;
+            margin-top: 1rem;
+            padding: 0.8rem;
+            background: var(--mango-orange);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: all 0.3s;
+        }
+
+        .day-link:hover {
+            background: var(--lotus-pink);
+            transform: scale(1.05);
+        }
+
+        /* Calendar View */
+        .calendar-view {
+            background: white;
+            padding: 3rem;
+            border-radius: 30px;
+            margin: 5rem 0;
+            box-shadow: 0 25px 50px rgba(255, 159, 28, 0.15);
+            border: 4px dashed var(--peacock-green);
+            text-align: center;
+        }
+
+        .calendar-title {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--mango-orange);
+        }
+
+        .calendar-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 auto;
+            max-width: 800px;
+        }
+
+        .calendar-table th {
+            background: var(--sky-blue);
+            color: white;
+            padding: 1rem;
+            font-weight: 600;
+        }
+
+        .calendar-table td {
+            padding: 1.2rem;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+            transition: all 0.3s;
+        }
+
+        .calendar-table td:hover {
+            background: var(--light-cream);
+            transform: scale(1.05);
+        }
+
+        .calendar-day {
+            font-weight: 700;
+            color: var(--mango-orange);
+        }
+
+        .calendar-date {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* CTA */
+        .cta {
+            text-align: center;
+            margin: 5rem 0;
+            padding: 3rem 5%;
+            background: linear-gradient(135deg, var(--sky-blue), var(--lavender-purple));
+            border-radius: 30px;
+            color: white;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
             margin-bottom: 1rem;
         }
-        .carousel-card h3 {
-            font-size: 1.5rem;
-            margin: 0.5rem 1rem;
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            background: var(--sunshine-yellow);
             color: var(--dark-text);
+            margin: 1rem 0.5rem 0;
         }
 
-        /* 10 Days Section */
-        .days-section { padding: 6rem 5%; background: linear-gradient(to bottom, #E8F5E9, #FFF8E1); text-align: center; }
-        .section-title { font-size: 3.2rem; margin-bottom: 1.5rem; background: linear-gradient(45deg, var(--sky-blue), var(--lavender-purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .section-subtitle { font-size: 1.3rem; color: #444; max-width: 900px; margin: 0 auto 4rem; font-weight: 500; }
-        .days-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; max-width: 1400px; margin: 0 auto; }
-        .day-card { background: white; border-radius: 30px; overflow: hidden; box-shadow: 0 20px 40px rgba(255, 159, 28, 0.15); transition: all 0.4s; position: relative; border: 4px solid var(--sunshine-yellow); }
-        .day-card:hover { transform: translateY(-20px) scale(1.03); box-shadow: 0 30px 60px rgba(255, 215, 10, 0.3); }
-        .day-header { padding: 1.8rem; text-align: center; color: white; font-weight: 700; }
-        .day-header h3 { font-size: 1.6rem; margin-bottom: 0.5rem; }
-        .day-header .date { font-size: 1rem; opacity: 0.9; }
-        .day-card:nth-child(1) .day-header { background: linear-gradient(45deg, #FFD60A, #FF9F1C); }
-        .day-card:nth-child(2) .day-header { background: linear-gradient(45deg, #FF6D60, #FF9FF3); }
-        .day-card:nth-child(3) .day-header { background: linear-gradient(45deg, #06FFA5, #4CC9F0); }
-        .day-card:nth-child(4) .day-header { background: linear-gradient(45deg, #FF6D60, #FFD60A); }
-        .day-content { padding: 2rem; }
-        .day-content img { width: 100%; height: 200px; object-fit: cover; border-radius: 20px; margin-bottom: 1.5rem; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
-        .day-content ul { text-align: left; margin: 1.5rem 0; padding-left: 1.8rem; }
-        .day-content ul li { margin-bottom: 0.8rem; position: relative; color: #333; font-weight: 500; }
-        .day-content ul li::before { content: '✨'; position: absolute; left: -1.8rem; font-size: 1.2rem; }
-        .read-more { display: inline-flex; align-items: center; gap: 10px; background: var(--peacock-green); color: white; padding: 0.8rem 1.8rem; border-radius: 50px; text-decoration: none; font-weight: 600; margin-top: 1rem; transition: all 0.3s; box-shadow: 0 8px 20px rgba(6, 255, 165, 0.3); }
-        .read-more:hover { background: var(--sky-blue); transform: translateY(-3px); box-shadow: 0 12px 25px rgba(76, 201, 240, 0.4); }
-
-        /* Culture Section */
-        .features { padding: 6rem 5%; background: linear-gradient(135deg, #E8F5E9, #FCE4EC); }
-        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; max-width: 1400px; margin: 0 auto; }
-        .feature-card { background: white; padding: 3rem 2rem; border-radius: 30px; text-align: center; box-shadow: 0 20px 40px rgba(255,109,96,0.15); transition: all 0.4s; border: 3px dashed transparent; }
-        .feature-card:hover { transform: translateY(-15px) rotate(-2deg); border-color: var(--lotus-pink); }
-        .feature-card img { width: 100%; height: 150px; object-fit: cover; border-radius: 20px; margin-bottom: 1rem; }
-        .feature-icon { width: 90px; height: 90px; background: linear-gradient(45deg, var(--mango-orange), var(--sunshine-yellow)); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; font-size: 2.5rem; color: white; box-shadow: 0 10px 25px rgba(255, 159, 28, 0.3); }
-        .feature-card h3 { margin-bottom: 1rem; font-size: 1.6rem; background: linear-gradient(45deg, var(--peacock-green), var(--sky-blue)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-
-        /* Video Gallery */
-        .video-gallery { padding: 6rem 5%; background: linear-gradient(135deg, #4CC9F0, #B388FF); color: white; text-align: center; }
-        .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; max-width: 1400px; margin: 3rem auto 0; }
-        .video-card { position: relative; border-radius: 25px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.2); transition: all 0.4s; }
-        .video-card:hover { transform: scale(1.05); }
-        .video-card iframe { width: 100%; height: 220px; border: none; }
-        .video-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s; }
-        .video-card:hover .video-overlay { opacity: 1; }
-        .play-btn { width: 70px; height: 70px; background: var(--sunshine-yellow); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--dark-text); font-size: 2rem; box-shadow: 0 10px 25px rgba(255, 215, 10, 0.4); }
+        .btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(255, 215, 10, 0.4);
+        }
 
         /* Footer */
-        footer { background: linear-gradient(135deg, var(--lavender-purple), var(--bubblegum)); color: white; padding: 5rem 5% 3rem; }
-        .footer-container { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; }
-        .footer-col h3 { font-size: 1.8rem; margin-bottom: 1.5rem; color: var(--sunshine-yellow); text-shadow: 1px 1px 3px rgba(0,0,0,0.2); }
-        .footer-col ul { list-style: none; }
-        .footer-col ul li { margin-bottom: 1rem; }
-        .footer-col a { color: white; text-decoration: none; font-weight: 500; transition: all 0.3s; display: inline-flex; align-items: center; gap: 8px; }
-        .footer-col a:hover { color: var(--sunshine-yellow); transform: translateX(5px); }
-        .social-links { display: flex; gap: 1.2rem; margin-top: 1.5rem; }
-        .social-links a { width: 50px; height: 50px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--mango-orange); font-size: 1.3rem; transition: all 0.3s; box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
-        .social-links a:hover { background: var(--sunshine-yellow); color: var(--dark-text); transform: translateY(-8px) rotate(360deg); }
-        .copyright { text-align: center; padding-top: 3rem; border-top: 2px dashed rgba(255,255,255,0.3); margin-top: 3rem; color: rgba(255,255,255,0.9); font-size: 1rem; font-weight: 500; }
-        .copyright i { color: #FF6D60; animation: heartbeat 1.5s infinite; }
-        @keyframes heartbeat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+        footer {
+            background: linear-gradient(135deg, var(--lavender-purple), var(--bubblegum));
+            color: white;
+            padding: 4rem 5% 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+
+        .footer-col h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.5rem;
+            color: var(--sunshine-yellow);
+        }
+
+        .footer-col a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s;
+        }
+
+        .footer-col a:hover {
+            color: var(--sunshine-yellow);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px dashed rgba(255,255,255,0.3);
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .copyright i {
+            color: #FF6D60;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+        }
 
         /* Responsive */
         @media (max-width: 992px) {
-            .hero h1 { font-size: 3.8rem; }
+            .hero h1 { font-size: 3.2rem; }
+            .days-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.8rem; }
+            .hero p { font-size: 1.2rem; }
+            .section-title { font-size: 2.2rem; }
             .nav-links { display: none; }
             .mobile-menu { display: block; }
-            .quick-facts { margin-top: -80px; padding: 3rem 5%; }
-        }
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 3rem; }
-            .hero p { font-size: 1.2rem; }
-            .section-title { font-size: 2.5rem; }
-            .cta-buttons { flex-direction: column; align-items: center; }
-            .btn { width: 80%; justify-content: center; }
-        }
-        @media (max-width: 576px) {
-            .hero h1 { font-size: 2.5rem; }
-            .days-grid, .features-grid, .video-grid, .carousel-grid { grid-template-columns: 1fr; }
-            .fact-card { padding: 2rem 1rem; }
+            .calendar-table { font-size: 0.9rem; }
         }
     </style>
 </head>
 <body>
-    <!-- Floating Bubbles -->
-    <div class="bubbles">
-        <div class="bubble" style="width: 80px; height: 80px; left: 10%; top: 20%; animation-delay: 0s;"></div>
-        <div class="bubble" style="width: 60px; height: 60px; left: 80%; top: 50%; animation-delay: 1s;"></div>
-        <div class="bubble" style="width: 100px; height: 100px; left: 40%; top: 70%; animation-delay: 2s;"></div>
-        <div class="bubble" style="width: 70px; height: 70px; left: 60%; top: 30%; animation-delay: 3s;"></div>
-    </div>
 
     <!-- Navigation -->
     <nav>
         <div class="nav-container">
-            <a href="#" class="logo">
+            <a href="../index.html" class="logo">
                 <i class="fas fa-sun"></i> OnamPedia
             </a>
             <ul class="nav-links">
-				<li><a href="index.html">Home</a></li>
-				<li><a href="days/index.html">10 Days</a></li>
-				<li><a href="sadhya.html">Sadhya</a></li>
-				<li><a href="legend.html">Legend</a></li>
-				<li><a href="history.html">History</a></li>
-				<li><a href="significance.html">Significance</a></li>
-				<li><a href="faq.html">FAQ</a></li>
+				<li><a href="../index.html">Home</a></li>
+				<li><a href="index.html">10 Days</a></li>
+				<li><a href="../sadhya.html">Sadhya</a></li>
+				<li><a href="../legend.html">Legend</a></li>
+				<li><a href="../history.html">History</a></li>
+				<li><a href="../significance.html">Significance</a></li>
+				<li><a href="../faq.html">FAQ</a></li>
 			</ul>
             <div class="mobile-menu">
                 <i class="fas fa-bars"></i>
@@ -306,326 +519,311 @@
     </nav>
 
     <!-- Hero Section -->
-    <header id="home">
-        <div class="hero">
-            <h1>Happy Onam!</h1>
-            <p>Celebrate Kerala's most joyful harvest festival with colors, flowers, feasts, dances, and endless happiness!</p>
-            <div class="search-container">
-                <input type="text" id="search-input" placeholder="Search joyfully... 'Pookalam ideas', 'Sadhya recipe', 'Boat race live'" />
-                <button class="search-btn">
-                    <i class="fas fa-search"></i> Find Joy!
-                </button>
-            </div>
-            <div class="cta-buttons">
-                <a href="#days" class="btn btn-primary">
-                    <i class="fas fa-calendar-heart"></i> Explore 10 Happy Days
-                </a>
-                <a href="sadhya.html" class="btn btn-secondary">
-                    <i class="fas fa-utensils"></i> Cook Sadhya
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Quick Facts -->
-    <section class="quick-facts">
-        <div class="facts-grid">
-            <div class="fact-card">
-                <i class="fas fa-rainbow"></i>
-                <h3>10 Colorful Days</h3>
-                <p>From Atham to Thiruvonam – every day bursts with joy!</p>
-            </div>
-            <div class="fact-card">
-                <i class="fas fa-leaf"></i>
-                <h3>26+ Yummy Dishes</h3>
-                <p>Served on banana leaves with love and flavors!</p>
-            </div>
-            <div class="fact-card">
-                <i class="fas fa-sun"></i>
-                <h3>Pookalam Magic</h3>
-                <p>Floral art that welcomes King Mahabali with smiles</p>
-            </div>
-            <div class="fact-card">
-                <i class="fas fa-dragon"></i>
-                <h3>Boat Race Thrills</h3>
-                <p>Snake boats racing with cheers and excitement!</p>
-            </div>
+    <section class="hero">
+        <h1>10 Days of Onam</h1>
+        <p>From Atham’s first flower to Thiruvonam’s grand feast — every day is a celebration of joy, equality, and gratitude!</p>
+        <div class="breadcrumb">
+            <a href="../index.html">Home</a> <span>></span> <span>10 Days</span>
         </div>
     </section>
 
-    <!-- Media Carousel -->
-    <section class="media-carousel" id="carousel">
-        <h2 class="section-title">Onam in Pictures</h2>
-        <p class="section-subtitle">Explore the vibrant moments of Onam celebrations!</p>
-        <div class="carousel-grid">
-            <div class="carousel-card">
-                <img src="pic/carousel/pookalam-creation.png" alt="Pookalam Creation">
-                <h3>Pookalam Creation</h3>
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Introduction -->
+        <section>
+            <h2 class="section-title">Journey Through Onam</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 3rem; font-size: 1.2rem; color: #444;">
+                Onam is celebrated over <strong>10 magical days</strong>, each with its own rituals, Pookalam growth, and festive spirit. Click any day to explore in detail!
+            </p>
+        </section>
+
+        <!-- 10 Days Grid -->
+        <section class="days-grid">
+
+            <!-- Day 1: Atham -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">1</div>
+                    <h3 class="day-title">Atham</h3>
+                    <p class="day-subtitle">The Joyful Beginning</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-star"></i></div>
+                    <p>First Pookalam with yellow flowers. Homes cleaned, new clothes bought.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">Pookalam Starts</span>
+                        <span class="highlight-tag">Onakkodi</span>
+                    </div>
+                    <a href="atham.html" class="day-link">Explore Atham</a>
+                </div>
             </div>
-            <div class="carousel-card">
-                <img src="pic/carousel/thiruvathira-dance.png" alt="Thiruvathira Dance">
-                <h3>Thiruvathira Dance</h3>
+
+            <!-- Day 2: Chithira -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">2</div>
+                    <h3 class="day-title">Chithira</h3>
+                    <p class="day-subtitle">Colors Begin</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-palette"></i></div>
+                    <p>Pookalam grows with new flowers. Shopping for clothes and gifts.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">2nd Layer</span>
+                        <span class="highlight-tag">Shopping</span>
+                    </div>
+                    <a href="chithira.html" class="day-link">Explore Chithira</a>
+                </div>
             </div>
-            <div class="carousel-card">
-                <img src="pic/carousel/vallamkali-boat-race.png" alt="Vallamkali Boat Race">
-                <h3>Vallamkali Boat Race</h3>
+
+            <!-- Day 3: Chodhi -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">3</div>
+                    <h3 class="day-title">Chodhi</h3>
+                    <p class="day-subtitle">Culture Awakens</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-drum"></i></div>
+                    <p>3rd Pookalam layer. Small feasts and cultural events begin.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">Family Feast</span>
+                        <span class="highlight-tag">Games</span>
+                    </div>
+                    <a href="chodhi.html" class="day-link">Explore Chodhi</a>
+                </div>
             </div>
-            <div class="carousel-card">
-                <img src="pic/carousel/onasadya-feast.jpg" alt="Onasadya Feast">
-                <h3>Onasadya Feast</h3>
+
+            <!-- Day 4: Vishakam -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">4</div>
+                    <h3 class="day-title">Vishakam</h3>
+                    <p class="day-subtitle">Preparations Peak</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-tools"></i></div>
+                    <p>Pookalam gets vibrant. Sadhya ingredients collected.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">4 Layers</span>
+                        <span class="highlight-tag">Sadhya Prep</span>
+                    </div>
+                    <a href="vishakam.html" class="day-link">Explore Vishakam</a>
+                </div>
             </div>
+
+            <!-- Day 5: Anizham -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">5</div>
+                    <h3 class="day-title">Anizham</h3>
+                    <p class="day-subtitle">Boat Race Time</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-ship"></i></div>
+                    <p>Vallamkali begins in many places. Pookalam grows bigger.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">Snake Boats</span>
+                        <span class="highlight-tag">5 Layers</span>
+                    </div>
+                    <a href="anizham.html" class="day-link">Explore Anizham</a>
+                </div>
+            </div>
+
+            <!-- Day 6: Thriketa -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">6</div>
+                    <h3 class="day-title">Thriketa</h3>
+                    <p class="day-subtitle">Festivity Rises</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-fire"></i></div>
+                    <p>Cultural programs everywhere. Homes decorated fully.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">Dance</span>
+                        <span class="highlight-tag">Music</span>
+                    </div>
+                    <a href="thriketa.html" class="day-link">Explore Thriketa</a>
+                </div>
+            </div>
+
+            <!-- Day 7: Moolam -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">7</div>
+                    <h3 class="day-title">Moolam</h3>
+                    <p class="day-subtitle">Grand Preparations</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-utensils"></i></div>
+                    <p>Sadhya cooking begins. Pookalam almost complete.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">7 Layers</span>
+                        <span class="highlight-tag">Cooking</span>
+                    </div>
+                    <a href="moolam.html" class="day-link">Explore Moolam</a>
+                </div>
+            </div>
+
+            <!-- Day 8: Pooradam -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">8</div>
+                    <h3 class="day-title">Pooradam</h3>
+                    <p class="day-subtitle">Mahabali Nears</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-crown"></i></div>
+                    <p>Statues of Mahabali installed. Final Pookalam touches.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">Vamana Idol</span>
+                        <span class="highlight-tag">8 Layers</span>
+                    </div>
+                    <a href="pooradam.html" class="day-link">Explore Pooradam</a>
+                </div>
+            </div>
+
+            <!-- Day 9: Uthradam -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">9</div>
+                    <h3 class="day-title">Uthradam</h3>
+                    <p class="day-subtitle">Mahabali Arrives</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-home"></i></div>
+                    <p>Mahabali reaches Kerala. First Sadhya served.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">Onasadhya</span>
+                        <span class="highlight-tag">9 Layers</span>
+                    </div>
+                    <a href="uthradam.html" class="day-link">Explore Uthradam</a>
+                </div>
+            </div>
+
+            <!-- Day 10: Thiruvonam -->
+            <div class="day-card">
+                <div class="day-header">
+                    <div class="day-number">10</div>
+                    <h3 class="day-title">Thiruvonam</h3>
+                    <p class="day-subtitle">The Grand Finale</p>
+                </div>
+                <div class="day-body">
+                    <div class="day-icon"><i class="fas fa-heart"></i></div>
+                    <p>Main day! Grand Sadhya, Pookalam peak, joy everywhere.</p>
+                    <div class="day-highlights">
+                        <span class="highlight-tag">26+ Dishes</span>
+                        <span class="highlight-tag">Peak Joy</span>
+                    </div>
+                    <a href="thiruvonam.html" class="day-link">Explore Thiruvonam</a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Calendar View -->
+        <section class="calendar-view">
+            <h3 class="calendar-title">Onam 2025 Calendar</h3>
+            <table class="calendar-table">
+                <tr>
+                    <th>Day</th>
+                    <th>Date</th>
+                    <th>Event</th>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Atham</td>
+                    <td class="calendar-date">Sep 6</td>
+                    <td>Pookalam begins</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Chithira</td>
+                    <td class="calendar-date">Sep 7</td>
+                    <td>Shopping starts</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Chodhi</td>
+                    <td class="calendar-date">Sep 8</td>
+                    <td>Cultural events</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Vishakam</td>
+                    <td class="calendar-date">Sep 9</td>
+                    <td>Sadhya prep</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Anizham</td>
+                    <td class="calendar-date">Sep 10</td>
+                    <td>Boat races</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Thriketa</td>
+                    <td class="calendar-date">Sep 11</td>
+                    <td>Full festivities</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Moolam</td>
+                    <td class="calendar-date">Sep 12</td>
+                    <td>Cooking begins</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Pooradam</td>
+                    <td class="calendar-date">Sep 13</td>
+                    <td>Mahabali idols</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Uthradam</td>
+                    <td class="calendar-date">Sep 14</td>
+                    <td>Mahabali arrives</td>
+                </tr>
+                <tr>
+                    <td class="calendar-day">Thiruvonam</td>
+                    <td class="calendar-date">Sep 15</td>
+                    <td>Grand Sadhya</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CTA -->
+        <div class="cta">
+            <h2>Start Your Onam Countdown!</h2>
+            <p>Which day will you celebrate first?</p>
+            <a href="atham.html" class="btn">
+                Begin with Atham
+            </a>
+            <a href="../sadhya.html" class="btn">
+                Plan Your Sadhya
+            </a>
         </div>
-    </section>
-
-<!-- 10 Days of Onam – Perfect Background Colors for Every Day -->
-<section class="days-section" id="days">
-    <h2 class="section-title">10 Days of Pure Joy!</h2>
-    <p class="section-subtitle">Each day brings new colors, rituals, and happiness. Let's celebrate together!</p>
-    <div class="days-grid">
-
-        <!-- Day 1: Atham -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#FFD60A,#FF9F1C);"><h3>Day 1: Atham</h3><p class="date">Pookalam Begins with Yellow!</p></div>
-            <div class="day-content">
-                <img src="pic/days/atham-pookalam.jpg" alt="Atham Pookalam">
-                <ul><li>First ring of bright yellow flowers</li><li>Homes sparkle with cleanliness</li><li>Idols welcome King Mahabali</li></ul>
-                <a href="days/atham.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 2: Chithira -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#FF6D60,#FF9FF3);"><h3>Day 2: Chithira</h3><p class="date">More Colors Added!</p></div>
-            <div class="day-content">
-                <img src="pic/days/chithira-pookalam.jpg" alt="Chithira Pookalam">
-                <ul><li>Second layer of vibrant flowers</li><li>Shopping for Onakkodi begins</li><li>Plan the grand Sadhya feast</li></ul>
-                <a href="days/chithira.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 3: Chodhi -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#06FFA5,#4CC9F0);"><h3>Day 3: Chodhi</h3><p class="date">Shopping Spree!</p></div>
-            <div class="day-content">
-                <img src="pic/days/chodhi-pookalam.jpg" alt="Chodhi Pookalam">
-                <ul><li>New clothes and gifts galore</li><li>Markets filled with laughter</li><li>Onakkodi for everyone!</li></ul>
-                <a href="days/chodhi.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 4: Vishakam -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#B388FF,#4CC9F0);"><h3>Day 4: Vishakam</h3><p class="date">Pookalam Grows Bigger!</p></div>
-            <div class="day-content">
-                <img src="pic/days/vishakam-pookalam.jpg" alt="Vishakam Pookalam">
-                <ul><li>Fourth layer of colorful flowers</li><li>Excitement builds</li><li>Family bonding time</li></ul>
-                <a href="days/vishakam.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 5: Anizham -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#FF9F1C,#FFD60A);"><h3>Day 5: Anizham</h3><p class="date">Five Layers of Beauty</p></div>
-            <div class="day-content">
-                <img src="pic/days/aish/five-layer.jpg" alt="Anizham Pookalam">
-                <ul><li>Fifth layer added</li><li>More intricate designs</li><li>Cultural events increase</li></ul>
-                <a href="days/anizham.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 6: Thriketa -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#FF6D60,#B388FF);"><h3>Day 6: Thriketa</h3><p class="date">Six Layers!</p></div>
-            <div class="day-content">
-                <img src="pic/days/aish/six-layer.jpg" alt="Thriketa Pookalam">
-                <ul><li>Sixth layer completed</li><li>Home decorations peak</li><li>Festive mood everywhere</li></ul>
-                <a href="days/thriketa.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 7: Moolam -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#06FFA5,#FF9FF3);"><h3>Day 7: Moolam</h3><p class="date">Seven Layers of Joy</p></div>
-            <div class="day-content">
-                <img src="pic/days/aish/seven-layer.jpg" alt="Moolam Pookalam">
-                <ul><li>Seventh layer added</li><li>Pookalam looks stunning</li><li>Games and music begin</li></ul>
-                <a href="days/moolam.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 8: Pooradam -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#FFD60A,#4CC9F0);"><h3>Day 8: Pooradam</h3><p class="date">Eight Layers!</p></div>
-            <div class="day-content">
-                <img src="pic/days/aish/eight-layer.jpg" alt="Pooradam Pookalam">
-                <ul><li>Eighth layer completed</li><li>Final shopping rush</li><li>Excitement at peak</li></ul>
-                <a href="days/pooradam.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 9: Uthradam -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#FF9F1C,#FF6D60);"><h3>Day 9: Uthradam</h3><p class="date">Mahabali Arrives!</p></div>
-            <div class="day-content">
-                <img src="pic/days/aish/nine-layer.jpg" alt="Uthradam Pookalam">
-                <ul><li>Ninth layer finished</li><li>King Mahabali's arrival</li><li>Grand preparations</li></ul>
-                <a href="days/uthradam.html" class="read-more">Explore <i class="fas fa-heart"></i></a>
-            </div>
-        </div>
-
-        <!-- Day 10: Thiruvonam -->
-        <div class="day-card">
-            <div class="day-header" style="background:linear-gradient(45deg,#FF6D60,#FFD60A);">
-                <h3>Day 10: Thiruvonam</h3><p class="date">The Grand Finale!</p>
-            </div>
-            <div class="day-content">
-                <img src="pic/days/thiruvonam-pookalam.jpg" alt="Thiruvonam Pookalam">
-                <ul><li>Ten-layer masterpiece</li><li>Grand Sadhya feast</li><li>King Mahabali visits!</li></ul>
-                <a href="days/thiruvonam.html" class="read-more">Celebrate <i class="fas fa-crown"></i></a>
-            </div>
-        </div>
-
     </div>
-    <a href="days/index.html" class="btn btn-primary" style="margin-top:3rem;">View All 10 Days <i class="fas fa-arrow-right"></i></a>
-</section>
-
-    <!-- Culture & Traditions -->
-    <section class="features">
-        <h2 class="section-title">Vibrant Culture</h2>
-        <p class="section-subtitle">Dance, eat, play, and celebrate with Kerala’s colorful traditions!</p>
-        <div class="features-grid">
-            <div class="feature-card">
-                <img src="pic/culture/sadhya-closeup.jpg" alt="Onam Sadhya">
-                <h3>Onam Sadhya</h3>
-                <p>Feast with 26+ dishes, recipes, and happiness!</p>
-                <a href="sadhya.html" class="read-more">Cook →</a>
-            </div>
-            <div class="feature-card">
-                <img src="pic/culture/kathakali-dance.jpg" alt="Kathakali Dance">
-                <h3>Dances & Music</h3>
-                <p>Thiruvathira, Pulikali, Kathakali – full of energy!</p>
-                <a href="dances.html" class="read-more">Watch →</a>
-            </div>
-            <div class="feature-card">
-                <img src="pic/culture/boat-race-action.jpg" alt="Vallamkali Boat Race">
-                <h3>Boat Races</h3>
-                <p>Vallamkali thrills with cheering crowds!</p>
-                <a href="boat-races.html" class="read-more">Race →</a>
-            </div>
-            <div class="feature-card">
-                <img src="pic/culture/pookalam-art.jpg" alt="Pookalam Art">
-                <h3>Pookalam Art</h3>
-                <p>Create beautiful floral designs daily!</p>
-                <a href="pookalam.html" class="read-more">Design →</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Video Gallery -->
-    <section class="video-gallery">
-        <h2 class="section-title">Watch the Joy!</h2>
-        <p class="section-subtitle">Videos of dances, recipes, races, and celebrations!</p>
-        <div class="video-grid">
-            <div class="video-card">
-                <iframe src="https://www.youtube.com/embed/8e8b2c5b5a5f" title="Onam Joy" allowfullscreen></iframe>
-                <div class="video-overlay">
-                    <div class="play-btn"><i class="fas fa-play"></i></div>
-                </div>
-            </div>
-            <div class="video-card">
-                <iframe src="https://www.youtube.com/embed/d0501ba2fe65" title="Sadhya" allowfullscreen></iframe>
-                <div class="video-overlay">
-                    <div class="play-btn"><i class="fas fa-play"></i></div>
-                </div>
-            </div>
-            <div class="video-card">
-                <iframe src="https://www.youtube.com/embed/1600585154340" title="Dance" allowfullscreen></iframe>
-                <div class="video-overlay">
-                    <div class="play-btn"><i class="fas fa-play"></i></div>
-                </div>
-            </div>
-        </div>
-        <a href="videos.html" class="btn btn-primary" style="margin-top: 2rem;">
-            More Videos <i class="fas fa-arrow-right"></i>
-        </a>
-    </section>
 
     <!-- Footer -->
     <footer>
         <div class="footer-container">
             <div class="footer-col">
                 <h3><i class="fas fa-sun"></i> OnamPedia</h3>
-                <p>Spreading Onam joy with colors, culture, and happiness worldwide!</p>
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-youtube"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                </div>
+                <p>Your joyful guide to Kerala's grand harvest festival!</p>
             </div>
             <div class="footer-col">
-                <h3>Happy Links</h3>
-                <ul>
-                    <li><a href="#days">10 Joyful Days</a></li>
-                    <li><a href="sadhya.html">Sadhya Recipes</a></li>
-                    <li><a href="history.html">Legend & History</a></li>
-                    <li><a href="events.html">Festival Calendar</a></li>
-                </ul>
+                <h3>10 Days</h3>
+                <a href="atham.html">Atham</a>
+                <a href="thiruvonam.html">Thiruvonam</a>
+                <a href="index.html">All Days</a>
             </div>
             <div class="footer-col">
-                <h3>Fun Resources</h3>
-                <ul>
-                    <li><a href="recipes.pdf">Recipe Book (PDF)</a></li>
-                    <li><a href="pookalam-guide.html">Pookalam Guide</a></li>
-                    <li><a href="faq.html">Happy FAQs</a></li>
-                    <li><a href="blog.html">Joyful Blog</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h3>Stay Happy!</h3>
-                <p>Get Onam updates and smiles in your inbox!</p>
-                <form style="margin-top: 1rem;">
-                    <input type="email" placeholder="Your happy email" style="padding: 1rem; width: 100%; border-radius: 50px; border: none; margin-bottom: 0.8rem; font-family: 'Quicksand', sans-serif;" />
-                    <button type="submit" style="background: var(--sunshine-yellow); color: var(--dark-text); border: none; padding: 1rem; border-radius: 50px; cursor: pointer; width: 100%; font-weight: 700;">Subscribe!</button>
-                </form>
+                <h3>Learn More</h3>
+                <a href="../legend.html">Mahabali Legend</a>
+                <a href="../significance.html">Why Celebrate</a>
+                <a href="../faq.html">FAQs</a>
             </div>
         </div>
         <div class="copyright">
-            © 2025 OnamPedia • Made with <i class="fas fa-heart"></i> and lots of Onam joy!
+            © 2025 OnamPedia • Made with <i class="fas fa-heart"></i> and Onam joy!
         </div>
     </footer>
 
-    <!-- Algolia Search -->
-    <script src="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-js@2.0.0"></script>
-    <script>
-        const { autocomplete } = window['@algolia/autocomplete-js'];
-        autocomplete({
-            container: '#search-input',
-            placeholder: 'Search happiness...',
-            getSources() {
-                return [{
-                    sourceId: 'pages',
-                    getItems({ query }) {
-                        const pages = [
-                            { title: 'Day 1: Atham - Yellow Joy!', url: 'days/atham.html', category: '10 Days' },
-                            { title: 'Onam Sadhya - 26 Dishes!', url: 'sadhya.html', category: 'Food' },
-                            { title: 'Vallamkali - Boat Race Thrills', url: 'boat-races.html', category: 'Fun' },
-                        ];
-                        return pages.filter(p => p.title.toLowerCase().includes(query.toLowerCase()));
-                    },
-                    templates: {
-                        item({ item }) {
-                            return `<a href="${item.url}" style="display:block;padding:0.8rem 1rem;color:#333;text-decoration:none;">
-                                <strong>${item.title}</strong><br><small style="color:#FF9F1C;">${item.category}</small>
-                            </a>`;
-                        }
-                    }
-                }];
-            }
-        });
-    </script>
-
-    <!-- Mobile Menu -->
+    <!-- Mobile Menu Script -->
     <script>
         document.querySelector('.mobile-menu').addEventListener('click', function() {
             const nav = document.querySelector('.nav-links');
