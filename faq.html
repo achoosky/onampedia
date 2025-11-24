@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Onam FAQs - Answers to all your questions about 10 Days, Sadhya, Pookalam, Boat Races, Mahabali, and more!" />
+    <title>Onam FAQs | OnamPedia</title>
+    <!-- SEO & Open Graph -->
+    <meta property="og:title" content="Onam FAQs - Everything You Want to Know" />
+    <meta property="og:description" content="Quick answers to common Onam questions: When is Onam? What is Sadhya? Why 10 days? Can non-Hindus celebrate?" />
+    <meta property="og:image" content="https://onampedia.com/assets/faq-hero.jpg" />
+    <meta property="og:url" content="https://onampedia.com/faq.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Favicon -->
+    <link rel="icon" href="pic/icons/favicon.ico" type="image/x-icon"/> <!-- Update if you add a favicon -->
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <!-- Custom CSS - Happy Onam Style (matched to history.html) -->
+    <style>
+        :root {
+            --sunshine-yellow: #FFD60A;
+            --mango-orange: #FF9F1C;
+            --lotus-pink: #FF6D60;
+            --peacock-green: #06FFA5;
+            --sky-blue: #4CC9F0;
+            --lavender-purple: #B388FF;
+            --bubblegum: #FF9FF3;
+            --white: #FFFFFF;
+            --light-cream: #FFF8E1;
+            --soft-gray: #F5F5F5;
+            --dark-text: #2D1B3D;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #FFF8E1, #E8F5E9);
+            color: var(--dark-text);
+            line-height: 1.8;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Fredoka One', cursive;
+            color: var(--dark-text);
+        }
+
+        /* === NAVIGATION (same as history.html) === */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 10px 30px rgba(255, 159, 28, 0.2);
+            border-bottom: 4px solid var(--sunshine-yellow);
+        }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; }
+        .logo { font-size: 2rem; font-weight: 700; color: var(--mango-orange); text-decoration: none; display: flex; align-items: center; gap: 12px; }
+        .logo i { color: var(--peacock-green); animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a {
+            color: var(--dark-text);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            transition: all 0.3s;
+        }
+        .nav-links a:hover {
+            background: var(--sunshine-yellow);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 215, 10, 0.4);
+        }
+        .mobile-menu { display: none; font-size: 1.8rem; color: var(--mango-orange); cursor: pointer; }
+
+        /* === HERO (matched to history.html) === */
+        .hero {
+            background: linear-gradient(45deg, var(--sunshine-yellow), var(--mango-orange), var(--lotus-pink), var(--peacock-green));
+            background-size: 300% 300%;
+            animation: rainbow 15s ease infinite;
+            color: white;
+            padding: 120px 5% 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        @keyframes rainbow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, white, #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        .hero p { font-size: 1.4rem; max-width: 800px; margin: 0 auto 2rem; font-weight: 500; }
+        .breadcrumb { display: flex; justify-content: center; gap: 0.5rem; margin-top: 1rem; font-size: 1rem; }
+        .breadcrumb a { color: white; text-decoration: none; opacity: 0.9; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        .breadcrumb span { opacity: 0.7; }
+
+        /* === MAIN CONTAINER (same width as history) === */
+        .container { max-width: 1200px; margin: 3rem auto; padding: 0 5%; }
+
+        .section-title {
+            font-size: 2.8rem;
+            text-align: center;
+            margin: 3rem 0 2rem;
+            background: linear-gradient(45deg, var(--sky-blue), var(--lavender-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* === FAQ TABS (kept, but spacing matched) === */
+        .faq-tabs {
+            display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; margin: 3rem 0 2rem;
+        }
+        .tab-btn {
+            padding: 0.8rem 1.8rem; border-radius: 50px; background: white; color: var(--dark-text);
+            font-weight: 600; border: 3px solid var(--lotus-pink); cursor: pointer; transition: all 0.3s;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .tab-btn:hover, .tab-btn.active {
+            background: var(--lotus-pink); color: white; transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 109, 96, 0.3);
+        }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+
+        /* === FAQ ACCORDION (same padding, colors, hover as history cards) === */
+        .faq-accordion { margin: 4rem 0; }
+        .faq-item {
+            background: white; border-radius: 25px; margin-bottom: 1.5rem;
+            box-shadow: 0 15px 35px rgba(255, 159, 28, 0.15); overflow: hidden;
+            border: 3px solid transparent; transition: all 0.4s;
+        }
+        .faq-item:hover {
+            border-color: var(--sunshine-yellow);
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px rgba(255, 215, 10, 0.2);
+        }
+        .faq-question {
+            padding: 1.8rem 2rem; cursor: pointer; display: flex; justify-content: space-between;
+            align-items: center; font-weight: 700; font-size: 1.2rem; color: var(--dark-text);
+            position: relative;
+        }
+        .faq-question::after {
+            content: '\f078'; font-family: 'Font Awesome 6 Free'; font-weight: 900;
+            color: var(--mango-orange); transition: transform 0.3s;
+        }
+        .faq-item.active .faq-question::after { transform: rotate(180deg); }
+        .faq-answer {
+            padding: 0 2rem; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease;
+            background: var(--light-cream); color: #444; font-weight: 500;
+        }
+        .faq-item.active .faq-answer { padding: 1.5rem 2rem; max-height: 500px; }
+        .faq-answer ul { margin: 1rem 0; padding-left: 1.5rem; }
+        .faq-answer li { margin-bottom: 0.5rem; }
+        .faq-answer strong { color: var(--mango-orange); }
+
+        /* === QUICK ANSWERS (same as info-grid in history) === */
+        .quick-answers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+        .quick-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(255, 109, 96, 0.15);
+            transition: all 0.4s;
+            border: 3px dashed var(--lotus-pink);
+        }
+        .quick-card:hover {
+            transform: translateY(-15px) rotate(1deg);
+            border-color: var(--peacock-green);
+        }
+        .quick-icon {
+            width: 80px; height: 80px;
+            background: linear-gradient(45deg, var(--mango-orange), var(--sunshine-yellow));
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 1.5rem; font-size: 2rem; color: white;
+        }
+        .quick-card h3 {
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, var(--peacock-green), var(--sky-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* === CTA (matched to history.html) === */
+        .cta {
+            background: linear-gradient(135deg, var(--sky-blue), var(--lavender-purple));
+            color: white;
+            padding: 4rem 5%;
+            text-align: center;
+            border-radius: 30px;
+            margin: 4rem 0;
+        }
+        .cta h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .cta p { max-width: 700px; margin: 0 auto 2rem; font-size: 1.2rem; }
+        .btn {
+            padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: 700;
+            font-size: 1.1rem; display: inline-flex; align-items: center; gap: 12px;
+            transition: all 0.3s; box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            background: var(--sunshine-yellow); color: var(--dark-text);
+        }
+        .btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(255, 215, 10, 0.4);
+        }
+
+        /* === FOOTER (same as history) === */
+        footer {
+            background: linear-gradient(135deg, var(--lavender-purple), var(--bubblegum));
+            color: white; padding: 4rem 5% 2rem; margin-top: 4rem;
+        }
+        .footer-container { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; }
+        .footer-col h3 { font-size: 1.6rem; margin-bottom: 1.5rem; color: var(--sunshine-yellow); }
+        .footer-col a { color: white; text-decoration: none; display: block; margin-bottom: 0.8rem; transition: color 0.3s; }
+        .footer-col a:hover { color: var(--sunshine-yellow); }
+        .copyright { text-align: center; padding-top: 2rem; border-top: 1px dashed rgba(255,255,255,0.3); margin-top: 2rem; font-size: 0.9rem; }
+        .copyright i { color: #FF6D60; animation: heartbeat 1.5s infinite; }
+        @keyframes heartbeat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+
+        /* === RESPONSIVE (same breakpoints) === */
+        @media (max-width: 992px) {
+            .hero h1 { font-size: 3.2rem; }
+            .faq-question { font-size: 1.1rem; }
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.8rem; }
+            .hero p { font-size: 1.2rem; }
+            .section-title { font-size: 2.2rem; }
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+            .tab-btn { font-size: 0.9rem; padding: 0.6rem 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-sun"></i> OnamPedia
+            </a>
+            <ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="days/index.html">10 Days</a></li>
+<li><a href="sadhya.html">Sadhya</a></li>
+<li><a href="legend.html">Legend</a></li>
+<li><a href="history.html">History</a></li>
+<li><a href="significance.html">Significance</a></li>
+<li><a href="faq.html">FAQ</a></li>
+</ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Onam FAQs</h1>
+        <p>Got questions? We’ve got joyful answers! From dates to dishes, legends to celebrations.</p>
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> <span>></span> <span>FAQs</span>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Category Tabs -->
+        <div class="faq-tabs">
+            <button class="tab-btn active" data-tab="general">
+                <i class="fas fa-question-circle"></i> General
+            </button>
+            <button class="tab-btn" data-tab="dates">
+                <i class="fas fa-calendar"></i> Dates & Days
+            </button>
+            <button class="tab-btn" data-tab="food">
+                <i class="fas fa-utensils"></i> Food
+            </button>
+            <button class="tab-btn" data-tab="culture">
+                <i class="fas fa-dragon"></i> Culture
+            </button>
+        </div>
+
+        <!-- FAQ Content -->
+        <div id="general" class="tab-content active">
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">What is Onam?</div>
+                    <div class="faq-answer">
+                        <p><strong>Onam</strong> is Kerala’s biggest harvest festival, celebrated for 10 days to welcome the legendary King <strong>Mahabali</strong>. It’s a time of joy, equality, feasts, flowers, and cultural performances!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Who celebrates Onam?</div>
+                    <div class="faq-answer">
+                        <p><strong>Everyone in Kerala!</strong> Hindus, Muslims, Christians, and people of all faiths join in. It’s a <strong>secular festival</strong> that unites all communities.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Why is Onam celebrated?</div>
+                    <div class="faq-answer">
+                        <p>To honor King Mahabali’s annual visit and celebrate:</p>
+                        <ul>
+                            <li><strong>Harvest season</strong></li>
+                            <li><strong>Social equality</strong></li>
+                            <li><strong>Family bonding</strong></li>
+                            <li><strong>Cultural heritage</strong></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can non-Hindus celebrate Onam?</div>
+                    <div class="faq-answer">
+                        <p><strong>Absolutely YES!</strong> Onam is a <strong>cultural festival</strong>, not just religious. Anyone can join in the Sadhya, Pookalam, and fun!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="dates" class="tab-content">
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">When is Onam in 2025?</div>
+                    <div class="faq-answer">
+                        <p><strong>Thiruvonam</strong> (main day): <strong>September 15, 2025</strong><br>
+                        Full 10-day festival: <strong>September 6 – September 15, 2025</strong></p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Why are there 10 days of Onam?</div>
+                    <div class="faq-answer">
+                        <p>Each day represents a stage of preparation and celebration:</p>
+                        <ul>
+                            <li><strong>Atham</strong>: Pookalam begins</li>
+                            <li><strong>Uthradam</strong>: Mahabali arrives</li>
+                            <li><strong>Thiruvonam</strong>: Grand feast & joy!</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Which is the most important day?</div>
+                    <div class="faq-answer">
+                        <p><strong>Thiruvonam</strong> — the 10th day. It’s when Mahabali visits, and the grand Sadhya is served!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="food" class="tab-content">
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">What is Onam Sadhya?</div>
+                    <div class="faq-answer">
+                        <p>A <strong>vegetarian feast</strong> with <strong>26+ dishes</strong> served on a banana leaf. Includes rice, curries, pickles, payasam, and more!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How many items are in Sadhya?</div>
+                    <div class="faq-answer">
+                        <p>Typically <strong>26 to 30 dishes</strong>, including:</p>
+                        <ul>
+                            <li>Avial, Thoran, Olan</li>
+                            <li>Pachadi, Kichadi</li>
+                            <li>3 types of Payasam</li>
+                            <li>Banana chips, pappadam</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I make Sadhya at home?</div>
+                    <div class="faq-answer">
+                        <p><strong>Yes!</strong> Start with 10–13 dishes. Check our <a href="sadhya.html">Sadhya Guide</a> for easy recipes!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="culture" class="tab-content">
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">What is Pookalam?</div>
+                    <div class="faq-answer">
+                        <p>A beautiful <strong>floral carpet</strong> made daily with 10 types of flowers. It grows bigger each day and welcomes Mahabali.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What are Onam games?</div>
+                    <div class="faq-answer">
+                        <p>Traditional games like:</p>
+                        <ul>
+                            <li><strong>Vadam Vali</strong> (Tug of war)</li>
+                            <li><strong>Uriyadi</strong> (Pot breaking)</li>
+                            <li><strong>Talappanthukali</strong> (Ball game)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What is Vallamkali?</div>
+                    <div class="faq-answer">
+                        <p>The famous <strong>snake boat race</strong> on Kerala’s backwaters. Teams of 100+ rowers compete with cheers and drums!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Answers -->
+        <section>
+            <h2 class="section-title">Quick Onam Facts</h2>
+            <div class="quick-answers">
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-calendar-day"></i></div>
+                    <h3>Main Day</h3>
+                    <p>Thiruvonam</p>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Dishes</h3>
+                    <p>26+</p>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-sun"></i></div>
+                    <h3>Pookalam Layers</h3>
+                    <p>10</p>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-ship"></i></div>
+                    <h3>Boat Rowers</h3>
+                    <p>100+</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <div class="cta">
+            <h2>Still Have Questions?</h2>
+            <p>Ask us anything — we’re here to spread Onam joy!</p>
+            <a href="contact.html" class="btn">
+                Contact Us <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3><i class="fas fa-sun"></i> OnamPedia</h3>
+                <p>Your joyful guide to Kerala's grand harvest festival!</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <a href="index.html#days">10 Days of Onam</a>
+                <a href="sadhya.html">Sadhya Recipes</a>
+                <a href="history.html">History</a>
+                <a href="events.html">Events</a>
+            </div>
+            <div class="footer-col">
+                <h3>Learn</h3>
+                <a href="legend.html">Mahabali Legend</a>
+                <a href="significance.html">Why We Celebrate</a>
+                <a href="faq.html">FAQs</a>
+                <a href="blog.html">Blog</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 OnamPedia • Made with <i class="fas fa-heart"></i> and Onam joy!
+        </div>
+    </footer>
+
+    <!-- Scripts (unchanged) -->
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+        // Tab Switching
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                btn.classList.add('active');
+                const tab = btn.getAttribute('data-tab');
+                document.getElementById(tab).classList.add('active');
+            });
+        });
+        // Mobile Menu
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const nav = document.querySelector('.nav-links');
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+            nav.style.flexDirection = 'column';
+            nav.style.position = 'absolute';
+            nav.style.top = '100%';
+            nav.style.left = 0;
+            nav.style.width = '100%';
+            nav.style.background = 'white';
+            nav.style.padding = '1.5rem 0';
+            nav.style.boxShadow = '0 10px 30px rgba(255,159,28,0.2)';
+        });
+    </script>
+</body>
+</html>

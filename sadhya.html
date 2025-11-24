@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Onam Sadhya - The Grand 26+ Dish Feast on Banana Leaf. Recipes, Serving Order, Significance & More!" />
+    <title>Onam Sadhya - The Grand Feast | OnamPedia</title>
+
+    <!-- SEO & Open Graph -->
+    <meta property="og:title" content="Onam Sadhya - 26+ Dishes of Joy!" />
+    <meta property="og:description" content="Explore the legendary Onam Sadhya feast served on banana leaf – recipes, serving order, and cultural significance." />
+    <meta property="og:image" content="pic/carousel/onasadya-feast.jpg" />
+    <meta property="og:url" content="https://onampedia.com/sadhya.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="pic/icons/favicon.ico" type="image/x-icon"/>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <style>
+        :root{
+            --sunshine-yellow:#FFD60A;--mango-orange:#FF9F1C;--lotus-pink:#FF6D60;--peacock-green:#06FFA5;
+            --sky-blue:#4CC9F0;--lavender-purple:#B388FF;--bubblegum:#FF9FF3;--white:#FFFFFF;
+            --light-cream:#FFF8E1;--dark-text:#2D1B3D;
+        }
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Quicksand',sans-serif;background:linear-gradient(135deg,#FFF8E1,#E8F5E9);color:var(--dark-text);line-height:1.8;overflow-x:hidden;}
+        h1,h2,h3,h4{font-family:'Fredoka One',cursive;color:var(--dark-text);text-shadow:2px 2px 8px rgba(255,215,10,.2);}
+
+        /* Navigation – CORRECT PATHS */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 10px 30px rgba(255, 159, 28, 0.2);
+            border-bottom: 4px solid var(--sunshine-yellow);
+        }
+        .nav-container{ 
+			max-width:1400px;
+			margin:auto;
+			display:flex;
+			justify-content:space-between;
+			align-items:center;
+		}
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--mango-orange);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+		.logo i {
+            color: var(--peacock-green);
+            animation: pulse 2s infinite;
+        }
+		@keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        .nav-links{display:flex;gap:2rem;list-style:none;}
+        .nav-links a{color:var(--dark-text);text-decoration:none;font-weight:600;font-size:1.1rem;padding:.5rem 1rem;border-radius:50px;transition:.3s;}
+        .nav-links a:hover{background:var(--sunshine-yellow);color:white;transform:translateY(-3px);box-shadow:0 5px 15px rgba(255,215,10,.4);}
+        .mobile-menu{display:none;font-size:1.8rem;color:var(--mango-orange);cursor:pointer;}
+
+        /* Hero */
+        .hero{
+            background:linear-gradient(45deg,var(--sunshine-yellow),var(--mango-orange),var(--lotus-pink),var(--peacock-green));
+            background-size:300% 300%;animation:rainbow 15s ease infinite;
+            color:white;padding:140px 5% 100px;text-align:center;position:relative;overflow:hidden;
+        }
+        @keyframes rainbow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+        .hero h1{font-size:5rem;margin-bottom:1rem;color:var(--white);text-shadow:0 0 15px rgba(0,0,0,.4);animation:bounce 2s infinite;}
+        @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+        .hero p{font-size:1.5rem;max-width:900px;margin:0 auto 2rem;opacity:.95;}
+
+        .container{max-width:1200px;margin:4rem auto;padding:0 5%;}
+        .section-title{font-size:3rem;text-align:center;margin:3rem 0 2rem;background:linear-gradient(45deg,var(--sky-blue),var(--lavender-purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+        .intro-text{font-size:1.3rem;text-align:center;max-width:900px;margin:0 auto 4rem;color:#444;}
+
+        .sadhya-plate{
+            background:white;border-radius:30px;padding:3rem;box-shadow:0 25px 60px rgba(255,159,28,.2);
+            border:5px solid var(--sunshine-yellow);margin:4rem 0;position:relative;overflow:hidden;
+        }
+        .sadhya-plate::before{
+            content:'';position:absolute;top:0;left:0;width:100%;height:12px;
+            background:linear-gradient(90deg,var(--peacock-green),var(--sky-blue),var(--lotus-pink));
+        }
+        .sadhya-plate img{width:100%;max-width:900px;display:block;margin:0 auto 2rem;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,.2);}
+
+        .dish-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin:4rem 0;}
+        .dish-card{background:white;padding:2rem;border-radius:25px;text-align:center;box-shadow:0 15px 35px rgba(255,159,28,.1);transition:.3s;}
+        .dish-card:hover{transform:translateY(-10px);box-shadow:0 25px 50px rgba(255,159,28,.2);}
+        .dish-card img{width:100%;height:160px;object-fit:cover;border-radius:20px;margin-bottom:1rem;}
+        .dish-card h3{font-size:1.5rem;margin:1rem 0 .5rem;background:linear-gradient(45deg,var(--mango-orange),var(--lotus-pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+
+        .serving-order{background:linear-gradient(135deg,var(--light-cream),#E8F5E9);padding:3rem;border-radius:25px;margin:4rem 0;}
+        .order-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;}
+        .order-step{background:white;padding:2rem;border-radius:20px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.08);}
+        .order-number{width:60px;height:60px;background:var(--mango-orange);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.5rem;font-weight:700;}
+
+        .cta{text-align:center;margin:5rem 0;padding:4rem 5%;background:linear-gradient(135deg,var(--sky-blue),var(--lavender-purple));border-radius:30px;color:white;}
+        .cta h2{font-size:2.8rem;margin-bottom:1rem;}
+        .btn{padding:1rem 3rem;border-radius:50px;background:var(--sunshine-yellow);color:var(--dark-text);text-decoration:none;font-weight:700;font-size:1.2rem;display:inline-flex;align-items:center;gap:12px;transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.2);}
+        .btn:hover{transform:translateY(-5px) scale(1.05);box-shadow:0 20px 40px rgba(255,215,10,.4);}
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--lavender-purple), var(--bubblegum));
+            color: white;
+            padding: 4rem 5% 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3 Rn;
+        }
+
+        .footer-col h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.5rem;
+            color: var(--sunshine-yellow);
+        }
+
+        .footer-col a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s;
+        }
+
+        .footer-col a:hover {
+            color: var(--sunshine-yellow);
+        }
+		
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px dashed rgba(255,255,255,0.3);
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .copyright i {
+            color: #FF6D60;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @media (max-width:768px){
+            .hero h1{font-size:3.5rem;}
+            .section-title{font-size:2.5rem;}
+            .nav-links{display:none;}
+            .mobile-menu{display:block;}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation – CORRECT PATHS -->
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-sun"></i> OnamPedia
+            </a>
+            <ul class="nav-links">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="days/index.html">10 Days</a></li>
+				<li><a href="sadhya.html">Sadhya</a></li>
+				<li><a href="legend.html">Legend</a></li>
+				<li><a href="history.html">History</a></li>
+				<li><a href="significance.html">Significance</a></li>
+				<li><a href="faq.html">FAQ</a></li>
+			</ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <h1>Onam Sadhya</h1>
+        <p>The legendary feast of Kerala — 26+ delicious vegetarian dishes served on a banana leaf</p>
+    </header>
+
+    <div class="container">
+        <p class="intro-text">
+            Onam Sadhya is the heart of the festival — a grand vegetarian banquet that brings families together in gratitude and joy. 
+            Every dish has a meaning, and eating together on a banana leaf is a beautiful tradition of equality and celebration.
+        </p>
+
+        <!-- Main Sadhya Image -->
+        <div class="sadhya-plate">
+            <img src="pic/carousel/onasadya-feast.jpg" alt="Full Onam Sadhya on Banana Leaf">
+        </div>
+
+        <h2 class="section-title">Traditional Dishes</h2>
+        <div class="dish-grid">
+            <div class="dish-card"><img src="pic/days/aish/avial.jpg" alt="Avial"><h3>Avial</h3><p>Mixed vegetables in coconut-yogurt gravy</p></div>
+            <div class="dish-card"><img src="pic/days/aish/thoran.jpg" alt="Thoran"><h3>Thoran</h3><p>Stir-fried vegetables with coconut</p></div>
+            <div class="dish-card"><img src="pic/days/aish/olan.jpg" alt="Olan"><h3>Olan</h3><p>Ash gourd & cowpeas in coconut milk</p></div>
+            <div class="dish-card"><img src="pic/days/aish/kalan.jpg" alt="Kalan"><h3>Kalan</h3><p>Yam & raw banana in thick yogurt</p></div>
+            <div class="dish-card"><img src="pic/days/aish/pachadi.jpg" alt="Pachadi"><h3>Pachadi</h3><p>Pineapple or bitter gourd in yogurt</p></div>
+            <div class="dish-card"><img src="pic/days/aish/payasam.jpg" alt="Payasam"><h3>Payasam</h3><p>Sweet dessert (Ada, Palada, Parippu)</p></div>
+        </div>
+
+        <h2 class="section-title">Serving Order on Banana Leaf</h2>
+        <div class="serving-order">
+            <div class="order-steps">
+                <div class="order-step"><div class="order-number">1</div><p>Salt & Pickles</p></div>
+                <div class="order-step"><div class="order-number">2</div><p>Banana Chips & Sharkara Varatti</p></div>
+                <div class="order-step"><div class="order-number">3</div><p>Upperi & Pappadam</p></div>
+                <div class="order-step"><div class="order-number">4</div><p>Avial, Thoran, Olan</p></div>
+                <div class="order-step"><div class="order-number">5</div><p>Rice + Sambhar + Rasam</p></div>
+                <div class="order-step"><div class="order-number">6</div><p>Payasam (3 types!)</p></div>
+            </div>
+        </div>
+
+        <div class="cta">
+            <h2>Ready to Cook Your Sadhya?</h2>
+            <p>Get traditional recipes and make this Onam unforgettable!</p>
+            <a href="recipes.pdf" class="btn">Download Sadhya Recipe Book <i class="fas fa-download"></i></a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3><i class="fas fa-sun"></i> OnamPedia</h3>
+                <p>Your joyful guide to Kerala's grand harvest festival!</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <a href="index.html#days">10 Days of Onam</a>
+                <a href="sadhya.html">Sadhya Recipes</a>
+                <a href="history.html">History</a>
+                <a href="events.html">Events</a>
+            </div>
+            <div class="footer-col">
+                <h3>Learn</h3>
+                <a href="legend.html">Mahabali Legend</a>
+                <a href="significance.html">Why We Celebrate</a>
+                <a href="faq.html">FAQs</a>
+                <a href="blog.html">Blog</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 OnamPedia • Made with <i class="fas fa-heart"></i> and Onam joy!
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-menu').addEventListener('click',function(){
+            const nav=document.querySelector('.nav-links');
+            nav.style.display=nav.style.display==='flex'?'none':'flex';
+            nav.style.flexDirection='column';nav.style.position='absolute';nav.style.top='100%';nav.style.left=0;
+            nav.style.width='100%';nav.style.background='white';nav.style.padding='1.5rem 0';
+            nav.style.boxShadow='0 10px 30px rgba(255,159,28,.2)';
+        });
+    </script>
+</body>
+</html>

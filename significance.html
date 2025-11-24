@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Why We Celebrate Onam - Cultural, Social, Spiritual, and Agricultural Significance of Kerala's Grand Harvest Festival." />
+    <title>Significance of Onam | OnamPedia</title>
+    <!-- SEO & Open Graph -->
+    <meta property="og:title" content="Why We Celebrate Onam - Meaning & Significance" />
+    <meta property="og:description" content="Explore the deep cultural, spiritual, social, and agricultural meaning behind Onam — a festival of equality, joy, and gratitude." />
+    <meta property="og:image" content="https://onampedia.com/assets/significance-hero.jpg" />
+    <meta property="og:url" content="https://onampedia.com/significance.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Favicon -->
+    <link rel="icon" href="pic/icons/favicon.ico" type="image/x-icon"/> <!-- Update if you add a favicon -->
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <!-- Custom CSS - Matched to history.html & faq.html -->
+    <style>
+        :root {
+            --sunshine-yellow: #FFD60A;
+            --mango-orange: #FF9F1C;
+            --lotus-pink: #FF6D60;
+            --peacock-green: #06FFA5;
+            --sky-blue: #4CC9F0;
+            --lavender-purple: #B388FF;
+            --bubblegum: #FF9FF3;
+            --white: #FFFFFF;
+            --light-cream: #FFF8E1;
+            --soft-gray: #F5F5F5;
+            --dark-text: #2D1B3D;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #FFF8E1, #E8F5E9);
+            color: var(--dark-text);
+            line-height: 1.8;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Fredoka One', cursive;
+            color: var(--dark-text);
+        }
+
+        /* === NAVIGATION === */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 10px 30px rgba(255, 159, 28, 0.2);
+            border-bottom: 4px solid var(--sunshine-yellow);
+        }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; }
+        .logo { font-size: 2rem; font-weight: 700; color: var(--mango-orange); text-decoration: none; display: flex; align-items: center; gap: 12px; }
+        .logo i { color: var(--peacock-green); animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a {
+            color: var(--dark-text);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            transition: all 0.3s;
+        }
+        .nav-links a:hover {
+            background: var(--sunshine-yellow);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 215, 10, 0.4);
+        }
+        .mobile-menu { display: none; font-size: 1.8rem; color: var(--mango-orange); cursor: pointer; }
+
+        /* === HERO === */
+        .hero {
+            background: linear-gradient(45deg, var(--sunshine-yellow), var(--mango-orange), var(--lotus-pink), var(--peacock-green));
+            background-size: 300% 300%;
+            animation: rainbow 15s ease infinite;
+            color: white;
+            padding: 120px 5% 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        @keyframes rainbow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, white, #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        .hero p { font-size: 1.4rem; max-width: 800px; margin: 0 auto 2rem; font-weight: 500; }
+        .breadcrumb { display: flex; justify-content: center; gap: 0.5rem; margin-top: 1rem; font-size: 1rem; }
+        .breadcrumb a { color: white; text-decoration: none; opacity: 0.9; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        .breadcrumb span { opacity: 0.7; }
+
+        /* === CONTAINER === */
+        .container { max-width: 1200px; margin: 3rem auto; padding: 0 5%; }
+
+        .section-title {
+            font-size: 2.8rem;
+            text-align: center;
+            margin: 3rem 0 2rem;
+            background: linear-gradient(45deg, var(--sky-blue), var(--lavender-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* === SIGNIFICANCE CARDS (matched to info-grid) === */
+        .significance-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+        .sig-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(255, 109, 96, 0.15);
+            transition: all 0.4s;
+            border: 3px dashed var(--lotus-pink);
+        }
+        .sig-card:hover {
+            transform: translateY(-15px) rotate(1deg);
+            border-color: var(--peacock-green);
+        }
+        .sig-icon {
+            width: 80px; height: 80px;
+            background: linear-gradient(45deg, var(--mango-orange), var(--sunshine-yellow));
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 1.5rem; font-size: 2rem; color: white;
+        }
+        .sig-card h3 {
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, var(--peacock-green), var(--sky-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* === VALUES SECTION (matched to info cards) === */
+        .values {
+            background: linear-gradient(135deg, var(--light-cream), #E8F5E9);
+            padding: 5rem 5%;
+            border-radius: 30px;
+            margin: 5rem 0;
+            text-align: center;
+        }
+        .values h2 {
+            font-size: 2.8rem;
+            margin-bottom: 2rem;
+            background: linear-gradient(45deg, var(--lotus-pink), var(--bubblegum));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .values-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 3rem auto 0;
+        }
+        .value-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+        .value-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(255, 215, 10, 0.2);
+        }
+        .value-item i {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, var(--sky-blue), var(--lavender-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .value-item h4 {
+            margin-bottom: 0.8rem;
+            color: var(--mango-orange);
+        }
+
+        /* === QUOTE SECTION (matched to cta-section) === */
+        .quote-section {
+            background: linear-gradient(135deg, var(--peacock-green), var(--sky-blue));
+            color: white;
+            padding: 5rem 5%;
+            text-align: center;
+            border-radius: 30px;
+            margin: 5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .quote-section::before, .quote-section::after {
+            content: '✨';
+            position: absolute;
+            font-size: 3rem;
+            opacity: 0.3;
+        }
+        .quote-section::before { top: 20px; left: 20px; }
+        .quote-section::after { bottom: 20px; right: 20px; }
+        .quote {
+            font-size: 1.8rem;
+            font-weight: 600;
+            max-width: 800px;
+            margin: 0 auto 1.5rem;
+            font-style: italic;
+        }
+        .quote-author { font-size: 1.2rem; opacity: 0.9; }
+
+        /* === IMAGE GRID (matched to image-gallery) === */
+        .meaning-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+        .meaning-card {
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            transition: transform 0.4s;
+        }
+        .meaning-card:hover { transform: scale(1.05); }
+        .meaning-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .meaning-caption {
+            padding: 1.2rem;
+            background: white;
+            text-align: center;
+            font-weight: 600;
+            color: var(--dark-text);
+            font-size: 1.1rem;
+        }
+
+        /* === CTA === */
+        .cta {
+            text-align: center;
+            margin: 4rem 0;
+        }
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            background: var(--sunshine-yellow);
+            color: var(--dark-text);
+        }
+        .btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(255, 215, 10, 0.4);
+        }
+
+        /* === FOOTER === */
+        footer {
+            background: linear-gradient(135deg, var(--lavender-purple), var(--bubblegum));
+            color: white;
+            padding: 4rem 5% 2rem;
+            margin-top: 4rem;
+        }
+        .footer-container { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; }
+        .footer-col h3 { font-size: 1.6rem; margin-bottom: 1.5rem; color: var(--sunshine-yellow); }
+        .footer-col a { color: white; text-decoration: none; display: block; margin-bottom: 0.8rem; transition: color 0.3s; }
+        .footer-col a:hover { color: var(--sunshine-yellow); }
+        .copyright { text-align: center; padding-top: 2rem; border-top: 1px dashed rgba(255,255,255,0.3); margin-top: 2rem; font-size: 0.9rem; }
+        .copyright i { color: #FF6D60; animation: heartbeat 1.5s infinite; }
+        @keyframes heartbeat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 992px) {
+            .hero h1 { font-size: 3.2rem; }
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.8rem; }
+            .hero p { font-size: 1.2rem; }
+            .section-title { font-size: 2.2rem; }
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+            .quote { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-sun"></i> OnamPedia
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="days/index.html">10 Days</a></li>
+                <li><a href="sadhya.html">Sadhya</a></li>
+                <li><a href="legend.html">Legend</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="significance.html">Significance</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Why We Celebrate Onam</h1>
+        <p>A festival that goes beyond food and fun — it’s about equality, gratitude, and the spirit of togetherness</p>
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> <span>></span> <span>Significance</span>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Introduction -->
+        <section>
+            <h2 class="section-title">The Deeper Meaning</h2>
+            <p style="text-align: center; font-size: 1.3rem; max-width: 900px; margin: 0 auto 3rem; color: #444;">
+                Onam is not just Kerala’s biggest festival — it’s a celebration of <strong>human values</strong>, <strong>harvest gratitude</strong>, and <strong>social harmony</strong>. Every ritual, from Pookalam to Sadhya, carries a message of joy and unity.
+            </p>
+        </section>
+
+        <!-- Significance Cards -->
+        <section class="significance-grid">
+            <div class="sig-card">
+                <div class="sig-icon"><i class="fas fa-heart"></i></div>
+                <h3>Cultural Unity</h3>
+                <p>Onam transcends religion, caste, and creed. Hindus, Muslims, Christians — everyone celebrates together with the same enthusiasm, making it a true symbol of <strong>Kerala’s secular spirit</strong>.</p>
+            </div>
+            <div class="sig-card">
+                <div class="sig-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Harvest Festival</h3>
+                <p>Marks the end of the monsoon and the beginning of the harvest season. Farmers thank Mother Earth with floral carpets (Pookalam) and grand feasts (Sadhya) for a bountiful yield.</p>
+            </div>
+            <div class="sig-card">
+                <div class="sig-icon"><i class="fas fa-users"></i></div>
+                <h3>Social Equality</h3>
+                <p>Rooted in Mahabali’s legend, Onam reminds us of a time when there was no discrimination. Rich and poor eat the same Sadhya on banana leaves — a powerful message of <strong>equality</strong>.</p>
+            </div>
+            <div class="sig-card">
+                <div class="sig-icon"><i class="fas fa-pray"></i></div>
+                <h3>Spiritual Renewal</h3>
+                <p>Mahabali’s annual visit is a reminder of devotion, humility, and keeping promises. It’s a time for spiritual reflection, family bonding, and starting anew with hope.</p>
+            </div>
+        </section>
+
+        <!-- Core Values -->
+        <section class="values">
+            <h2>Onam Teaches Us...</h2>
+            <div class="values-list">
+                <div class="value-item">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Generosity</h4>
+                    <p>Like Mahabali, give without expectation</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-balance-scale"></i>
+                    <h4>Equality</h4>
+                    <p>No one is above or below another</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Gratitude</h4>
+                    <p>Thank nature for every harvest</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-smile"></i>
+                    <h4>Joy in Simplicity</h4>
+                    <p>Happiness lies in togetherness</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inspirational Quote -->
+        <section class="quote-section">
+            <p class="quote">“Onam is not just a festival to cherish, but a moment to renew our faith in goodness, equality, and prosperity for all.”</p>
+            <p class="quote-author">— A Kerala Elder</p>
+        </section>
+
+        <!-- Visual Meaning -->
+        <section>
+            <h2 class="section-title">Onam in Action</h2>
+            <div class="meaning-images">
+                <div class="meaning-card">
+                    <img src="pic/days/aish/eating.jpg" alt="Sadhya">
+                    <div class="meaning-caption">Sadhya: Eating Together as Equals</div>
+                </div>
+                <div class="meaning-card">
+                    <img src="pic/days/aish/ten-layer.jpg" alt="Pookalam">
+                    <div class="meaning-caption">Pookalam: Gratitude to Earth</div>
+                </div>
+                <div class="meaning-card">
+                    <img src="pic/days/boat-race.jpg" alt="Boat Race">
+                    <div class="meaning-caption">Vallamkali: Team Spirit & Unity</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <div class="cta">
+            <a href="legend.html" class="btn">
+                Read the Legend of Mahabali <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3><i class="fas fa-sun"></i> OnamPedia</h3>
+                <p>Your joyful guide to Kerala's grand harvest festival!</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <a href="index.html#days">10 Days of Onam</a>
+                <a href="sadhya.html">Sadhya Recipes</a>
+                <a href="history.html">History</a>
+                <a href="events.html">Events</a>
+            </div>
+            <div class="footer-col">
+                <h3>Learn</h3>
+                <a href="legend.html">Mahabali Legend</a>
+                <a href="significance.html">Why We Celebrate</a>
+                <a href="faq.html">FAQs</a>
+                <a href="blog.html">Blog</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 OnamPedia • Made with <i class="fas fa-heart"></i> and Onam joy!
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const nav = document.querySelector('.nav-links');
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+            nav.style.flexDirection = 'column';
+            nav.style.position = 'absolute';
+            nav.style.top = '100%';
+            nav.style.left = 0;
+            nav.style.width = '100%';
+            nav.style.background = 'white';
+            nav.style.padding = '1.5rem 0';
+            nav.style.boxShadow = '0 10px 30px rgba(255,159,28,0.2)';
+        });
+    </script>
+</body>
+</html>

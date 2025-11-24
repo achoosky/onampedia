@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Contact OnamPedia - Get in Touch, Send Wishes, Ask Questions about Onam Festival!" />
+    <title>Contact Us - OnamPedia</title>
+
+    <!-- SEO & Open Graph -->
+    <meta property="og:title" content="Contact OnamPedia - We’d Love to Hear from You!" />
+    <meta property="og:description" content="Questions about Onam? Want to share your Pookalam or Sadhya photos? Reach out to us!" />
+    <meta property="og:image" content="pic/hero-background.png" />
+    <meta property="og:url" content="https://onampedia.com/contact.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="pic/icons/favicon.ico" type="image/x-icon"/>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <style>
+        :root{
+            --sunshine-yellow:#FFD60A;--mango-orange:#FF9F1C;--lotus-pink:#FF6D60;--peacock-green:#06FFA5;
+            --sky-blue:#4CC9F0;--lavender-purple:#B388FF;--bubblegum:#FF9FF3;--white:#FFFFFF;
+            --light-cream:#FFF8E1;--dark-text:#2D1B3D;
+        }
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Quicksand',sans-serif;background:linear-gradient(135deg,#FFF8E1,#E8F5E9);color:var(--dark-text);line-height:1.8;overflow-x:hidden;}
+        h1,h2,h3{font-family:'Fredoka One',cursive;color:var(--dark-text);text-shadow:2px 2px 8px rgba(255,215,10,.2);}
+
+        /* Navigation */
+        nav{background:rgba(255,255,255,.95);padding:1rem 5%;position:fixed;width:100%;top:0;z-index:1000;backdrop-filter:blur(15px);box-shadow:0 10px 30px rgba(255,159,28,.2);border-bottom:4px solid var(--sunshine-yellow);}
+        .nav-container{max-width:1400px;margin:auto;display:flex;justify-content:space-between;align-items:center;}
+        .logo img{height:40px;vertical-align:middle;}
+        .nav-links{display:flex;gap:2rem;list-style:none;}
+        .nav-links a{color:var(--dark-text);text-decoration:none;font-weight:600;font-size:1.1rem;padding:.5rem 1rem;border-radius:50px;transition:.3s;}
+        .nav-links a:hover{background:var(--sunshine-yellow);color:white;transform:translateY(-3px);box-shadow:0 5px 15px rgba(255,215,10,.4);}
+        .mobile-menu{display:none;font-size:1.8rem;color:var(--mango-orange);cursor:pointer;}
+
+        /* Hero */
+        .hero{
+            background:linear-gradient(45deg,var(--sunshine-yellow),var(--mango-orange),var(--lotus-pink),var(--peacock-green));
+            background-size:300% 300%;animation:rainbow 15s ease infinite;
+            color:white;padding:140px 5% 100px;text-align:center;position:relative;overflow:hidden;
+        }
+        @keyframes rainbow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+        .hero h1{font-size:5rem;margin-bottom:1rem;color:var(--white);text-shadow:0 0 15px rgba(0,0,0,.4);animation:bounce 2s infinite;}
+        @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+        .hero p{font-size:1.5rem;max-width:900px;margin:0 auto 2rem;opacity:.95;}
+
+        .container{max-width:1100px;margin:4rem auto;padding:0 5%;}
+
+        /* Contact Card */
+        .contact-card{
+            background:white;padding:3rem;border-radius:30px;
+            box-shadow:0 25px 60px rgba(255,159,28,.2);margin:4rem 0;
+            border:5px solid var(--sunshine-yellow);position:relative;overflow:hidden;
+        }
+        .contact-card::before{
+            content:'';position:absolute;top:0;left:0;width:100%;height:12px;
+            background:linear-gradient(90deg,var(--peacock-green),var(--sky-blue),var(--lotus-pink));
+        }
+        .contact-info{
+            display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem;
+            margin-top:2rem;
+        }
+        .info-item{
+            background:var(--light-cream);padding:2rem;border-radius:25px;text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,.08);
+        }
+        .info-item i{font-size:3rem;margin-bottom:1rem;color:var(--mango-orange);}
+        .info-item h3{margin:1rem 0 .5rem;font-size:1.6rem;}
+        .info-item a{color:var(--mango-orange);text-decoration:none;font-weight:600;}
+        .info-item a:hover{color:var(--peacock-green);}
+
+        /* Contact Form */
+        .contact-form{
+            background:white;padding:3rem;border-radius:30px;
+            box-shadow:0 25px 60px rgba(255,159,28,.2);margin:4rem 0;
+            border:4px solid var(--sunshine-yellow);
+        }
+        .form-grid{
+            display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;
+        }
+        .form-group input,.form-group textarea{
+            width:100%;padding:1rem;border-radius:50px;border:2px solid var(--soft-gray);
+            font-family:'Quicksand',sans-serif;font-size:1rem;outline:none;transition:.3s;
+        }
+        .form-group input:focus,.form-group textarea:focus{border-color:var(--peacock-green);}
+        .form-group textarea{height:150px;border-radius:20px;}
+        .submit-btn{
+            background:linear-gradient(45deg,var(--peacock-green),var(--sky-blue));
+            color:white;padding:1rem 3rem;border:none;border-radius:50px;
+            font-weight:700;font-size:1.2rem;cursor:pointer;transition:.3s;
+            box-shadow:0 8px 25px rgba(6,255,165,.4);
+        }
+        .submit-btn:hover{background:linear-gradient(45deg,var(--sky-blue),var(--peacock-green));transform:translateY(-5px);}
+
+        .cta{text-align:center;margin:5rem 0;padding:4rem 5%;background:linear-gradient(135deg,var(--sky-blue),var(--lavender-purple));border-radius:30px;color:white;}
+        .cta h2{font-size:2.8rem;margin-bottom:1rem;}
+
+        footer{background:linear-gradient(135deg,var(--lavender-purple),var(--bubblegum));color:white;padding:5rem 5% 3rem;text-align:center;}
+        .copyright{font-size:1rem;margin-top:2rem;}
+
+        @media (max-width:768px){
+            .hero h1{font-size:3.5rem;}
+            .form-grid{grid-template-columns:1fr;}
+            .nav-links{display:none;}
+            .mobile-menu{display:block;}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="pic/icons/logo.png" alt="OnamPedia" style="height:40px;">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="days/index.html">10 Days</a></li>
+                <li><a href="sadhya.html">Sadhya</a></li>
+                <li><a href="dances.html">Dances</a></li>
+                <li><a href="legend.html">Legend</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <h1>Contact Us</h1>
+        <p>We’d love to hear from you! Questions, feedback, or Onam wishes — send them our way!</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Contact Info -->
+        <div class="contact-card">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:hello@onampedia.com">hello@onampedia.com</a></p>
+                </div>
+                <div class="info-item">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p><a href="https://instagram.com/onampedia" target="_blank">@onampedia</a></p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-heart"></i>
+                    <h3>Submit Your Onam</h3>
+                    <p>Share your Pookalam, Sadhya, or dance photos with us!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <h2 class="section-title">Send a Message</h2>
+            <form action="https://formspree.io/f/your-form-id" method="POST">
+                <div class="form-grid">
+                    <div class="form-group"><input type="text" name="name" placeholder="Your Name" required></div>
+                    <div class="form-group"><input type="email" name="email" placeholder="Your Email" required></div>
+                </div>
+                <div class="form-group"><input type="text" name="subject" placeholder="Subject"></div>
+                <div class="form-group"><textarea name="message" placeholder="Your Message" required></textarea></div>
+                <div style="text-align:center;">
+                    <button type="submit" class="submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                </div>
+            </form>
+        </div>
+
+        <div class="cta">
+            <h2>Happy Onam from OnamPedia!</h2>
+            <p>May your life be filled with colors, joy, and togetherness.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="copyright">
+            © 2025 OnamPedia • Made with <i class="fas fa-heart" style="color:#FF6D60;"></i> and lots of Onam joy!
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-menu').addEventListener('click',function(){
+            const nav=document.querySelector('.nav-links');
+            nav.style.display=nav.style.display==='flex'?'none':'flex';
+            nav.style.flexDirection='column';nav.style.position='absolute';nav.style.top='100%';nav.style.left=0;
+            nav.style.width='100%';nav.style.background='white';nav.style.padding='1.5rem 0';
+            nav.style.boxShadow='0 10px 30px rgba(255,159,28,.2)';
+        });
+    </script>
+</body>
+</html>

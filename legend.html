@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="The Legend of Mahabali - The Benevolent King, Vamana Avatar, and the Origin of Onam Festival." />
+    <title>Legend of Mahabali | OnamPedia</title>
+
+    <!-- SEO & Open Graph -->
+    <meta property="og:title" content="The Legend of King Mahabali & Onam" />
+    <meta property="og:description" content="Discover the epic story of Mahabali, Vishnu's Vamana avatar, and why Kerala celebrates his return every year." />
+    <meta property="og:image" content="https://onampedia.com/assets/legend-hero.jpg" />
+    <meta property="og:url" content="https://onampedia.com/legend.html" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="pic/icons/favicon.ico" type="image/x-icon"/> <!-- Update if you add a favicon -->
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <!-- Custom CSS - Happy Onam Style -->
+    <style>
+        :root {
+            --sunshine-yellow: #FFD60A;
+            --mango-orange: #FF9F1C;
+            --lotus-pink: #FF6D60;
+            --peacock-green: #06FFA5;
+            --sky-blue: #4CC9F0;
+            --lavender-purple: #B388FF;
+            --bubblegum: #FF9FF3;
+            --white: #FFFFFF;
+            --light-cream: #FFF8E1;
+            --soft-gray: #F5F5F5;
+            --dark-text: #2D1B3D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #FFF8E1, #E8F5E9);
+            color: var(--dark-text);
+            line-height: 1.8;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Fredoka One', cursive;
+            color: var(--dark-text);
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 10px 30px rgba(255, 159, 28, 0.2);
+            border-bottom: 4px solid var(--sunshine-yellow);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--mango-orange);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo i {
+            color: var(--peacock-green);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--dark-text);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            transition: all 0.3s;
+        }
+
+        .nav-links a:hover {
+            background: var(--sunshine-yellow);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 215, 10, 0.4);
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.8rem;
+            color: var(--mango-orange);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(45deg, var(--mango-orange), var(--lotus-pink), var(--peacock-green), var(--sky-blue));
+            background-size: 300% 300%;
+            animation: rainbow 15s ease infinite;
+            color: white;
+            padding: 120px 5% 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes rainbow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .hero h1 {
+            font-size: 4.2rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, white, #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-weight: 500;
+        }
+
+        .breadcrumb {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            font-size: 1rem;
+        }
+
+        .breadcrumb a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.9;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .breadcrumb span {
+            opacity: 0.7;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 5%;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            text-align: center;
+            margin: 3rem 0 2rem;
+            background: linear-gradient(45deg, var(--sky-blue), var(--lavender-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Story Timeline */
+        .story-timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 4rem auto;
+            padding: 2rem 0;
+        }
+
+        .story-timeline::before {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background: linear-gradient(to bottom, var(--sunshine-yellow), var(--peacock-green));
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+            border-radius: 3px;
+        }
+
+        .story-item {
+            padding: 1.5rem 2.5rem;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+
+        .story-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+            padding-right: 5rem;
+        }
+
+        .story-item:nth-child(even) {
+            left: 50%;
+            padding-left: 5rem;
+        }
+
+        .story-item::after {
+            content: '';
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            right: -18px;
+            background: white;
+            border: 6px solid var(--mango-orange);
+            top: 30px;
+            border-radius: 50%;
+            z-index: 1;
+            box-shadow: 0 0 0 5px var(--light-cream);
+        }
+
+        .story-item:nth-child(odd)::after {
+            left: -17px;
+        }
+
+        .story-content {
+            padding: 2rem;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 20px 40px rgba(255, 159, 28, 0.15);
+            position: relative;
+            border: 4px solid var(--sunshine-yellow);
+        }
+
+        .story-content h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--mango-orange);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .story-content h3 i {
+            color: var(--peacock-green);
+        }
+
+        .story-content p {
+            color: #444;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .story-quote {
+            background: var(--light-cream);
+            padding: 1.5rem;
+            border-left: 5px solid var(--lotus-pink);
+            font-style: italic;
+            margin: 1.5rem 0;
+            border-radius: 0 15px 15px 0;
+            color: #555;
+        }
+
+        /* Character Cards */
+        .characters {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+
+        .character-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(255, 109, 96, 0.15);
+            transition: all 0.4s;
+            border: 4px dashed var(--lotus-pink);
+        }
+
+        .character-card:hover {
+            transform: translateY(-15px) rotate(2deg);
+            border-color: var(--peacock-green);
+        }
+
+        .character-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(45deg, var(--mango-orange), var(--sunshine-yellow));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2.8rem;
+            color: white;
+            box-shadow: 0 15px 30px rgba(255, 159, 28, 0.3);
+        }
+
+        .character-card h3 {
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, var(--peacock-green), var(--sky-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .character-card p {
+            color: #555;
+            font-weight: 500;
+        }
+
+        /* Moral Section */
+        .moral {
+            background: linear-gradient(135deg, var(--sky-blue), var(--lavender-purple));
+            color: white;
+            padding: 4rem 5%;
+            text-align: center;
+            border-radius: 30px;
+            margin: 5rem 0;
+        }
+
+        .moral h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .moral p {
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-size: 1.3rem;
+            font-weight: 500;
+        }
+
+        /* Story Images */
+        .story-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 4rem 0;
+        }
+
+        .img-card {
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            transition: transform 0.4s;
+        }
+
+        .img-card:hover {
+            transform: scale(1.05);
+        }
+
+        .img-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .img-caption {
+            padding: 1.2rem;
+            background: white;
+            text-align: center;
+            font-weight: 600;
+            color: var(--dark-text);
+        }
+
+        /* CTA */
+        .cta {
+            text-align: center;
+            margin: 4rem 0;
+        }
+
+        .btn {
+            padding: 1rem 3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            background: var(--sunshine-yellow);
+            color: var(--dark-text);
+        }
+
+        .btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(255, 215, 10, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--lavender-purple), var(--bubblegum));
+            color: white;
+            padding: 4rem 5% 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3 Rn;
+        }
+
+        .footer-col h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.5rem;
+            color: var(--sunshine-yellow);
+        }
+
+        .footer-col a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s;
+        }
+
+        .footer-col a:hover {
+            color: var(--sunshine-yellow);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px dashed rgba(255,255,255,0.3);
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .copyright i {
+            color: #FF6D60;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 { font-size: 3.2rem; }
+            .story-timeline::before { left: 31px; }
+            .story-item { width: 100%; padding-left: 80px; padding-right: 25px; }
+            .story-item:nth-child(odd) { left: 0; text-align: left; padding-right: 25px; padding-left: 80px; }
+            .story-item:nth-child(even) { left: 0; }
+            .story-item::after { left: 15px; }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.8rem; }
+            .hero p { font-size: 1.2rem; }
+            .section-title { font-size: 2.2rem; }
+            .nav-links { display: none; }
+            .mobile-menu { display: block; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-sun"></i> OnamPedia
+            </a>
+            <ul class="nav-links">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="days/index.html">10 Days</a></li>
+				<li><a href="sadhya.html">Sadhya</a></li>
+				<li><a href="legend.html">Legend</a></li>
+				<li><a href="history.html">History</a></li>
+				<li><a href="significance.html">Significance</a></li>
+				<li><a href="faq.html">FAQ</a></li>
+			</ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Legend of Mahabali</h1>
+        <p>The epic tale of a king so great, even the gods were jealous — and why Kerala welcomes him home every year!</p>
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> <span>></span> <span>Legend</span>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Introduction -->
+        <section>
+            <h2 class="section-title">The Story That Started Onam</h2>
+            <p style="text-align: center; font-size: 1.3rem; max-width: 900px; margin: 0 auto 3rem; color: #444;">
+                Long ago, there lived a king named <strong>Mahabali</strong> — so just, generous, and beloved that his kingdom knew no poverty, war, or sadness. This is the myth that explains why Onam is celebrated with such joy and equality.
+            </p>
+    </div>
+
+        <!-- Story Timeline -->
+        <section class="story-timeline">
+            <div class="story-item">
+                <div class="story-content">
+                    <h3><i class="fas fa-crown"></i> The Golden Rule of Mahabali</h3>
+                    <p>Mahabali, grandson of Prahlada, ruled the three worlds with perfect justice. There was no discrimination, no poverty, and no crime. People lived in harmony, and even the gods were in awe.</p>
+                    <div class="story-quote">
+                        "In Mahabali's kingdom, one man’s gain was everyone’s joy."
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-item">
+                <div class="story-content">
+                    <h3><i class="fas fa-bolt"></i> The Jealous Gods</h3>
+                    <p>The Devas (gods) grew worried. Mahabali’s fame surpassed even Indra, king of heaven. They pleaded with Lord Vishnu to restore balance.</p>
+                </div>
+            </div>
+
+            <div class="story-item">
+                <div class="story-content">
+                    <h3><i class="fas fa-child"></i> Vamana Avatar Appears</h3>
+                    <p>Vishnu took the form of a small Brahmin boy named <strong>Vamana</strong> and visited Mahabali during a grand yajna (sacrifice).</p>
+                </div>
+            </div>
+
+            <div class="story-item">
+                <div class="story-content">
+                    <h3><i class="fas fa-gift"></i> The Three Steps Boon</h3>
+                    <p>Mahabali, known for never refusing a request, offered Vamana anything. The boy asked for land he could cover in <strong>three steps</strong>. Mahabali agreed instantly.</p>
+                    <div class="story-quote">
+                        "A king’s word is his crown."
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-item">
+                <div class="story-content">
+                    <h3><i class="fas fa-mountain"></i> The Cosmic Steps</h3>
+                    <p>Vamana grew into a giant! His first step covered Earth, the second covered Heaven. There was no place for the third.</p>
+                </div>
+            </div>
+
+            <div class="story-item">
+                <div class="story-content">
+                    <h3><i class="fas fa-heart"></i> Mahabali’s Final Wish</h3>
+                    <p>Realizing it was Vishnu, Mahabali bowed and offered his head for the third step. Touched by his devotion, Vishnu granted him a boon: <strong>to visit his people once every year</strong>.</p>
+                    <div class="story-quote">
+                        "Onam is when Mahabali returns — and Kerala becomes paradise again."
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Characters -->
+        <section>
+            <h2 class="section-title">Meet the Heroes</h2>
+            <div class="characters">
+                <div class="character-card">
+                    <div class="character-icon"><i class="fas fa-crown"></i></div>
+                    <h3>King Mahabali</h3>
+                    <p>The just demon king who ruled with love and equality. Symbol of generosity and leadership.</p>
+                </div>
+                <div class="character-card">
+                    <div class="character-icon"><i class="fas fa-pray"></i></div>
+                    <h3>Vamana</h3>
+                    <p>Vishnu’s dwarf avatar who tested Mahabali’s promise. Represents humility and divine play.</p>
+                </div>
+                <div class="character-card">
+                    <div class="character-icon"><i class="fas fa-feather-alt"></i></div>
+                    <h3>Shukracharya</h3>
+                    <p>Mahabali’s guru who warned him not to grant the boon. Symbol of wisdom and caution.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Moral of the Story -->
+        <section class="moral">
+            <h2>The Heart of Onam</h2>
+            <p>Mahabali was sent to the netherworld, but his spirit lives on. Every Onam, Kerala becomes a land of equality, joy, and abundance — just like in his golden age.</p>
+            <p><strong>Onam teaches us: True greatness lies in humility, generosity, and keeping your word — even to a child.</strong></p>
+        </section>
+
+        <!-- Visual Story -->
+        <section>
+            <h2 class="section-title">The Legend in Art</h2>
+            <div class="story-images">
+                <div class="img-card">
+                    <img src="pic/days/aish/vamanan.jpg" alt="Mahabali">
+                    <div class="img-caption">Mahabali Welcoming Vamana</div>
+                </div>
+                <div class="img-card">
+                    <img src="pic/days/aish/cosmic.jpg" alt="Vamana Step">
+                    <div class="img-caption">Vamana's Cosmic Steps</div>
+                </div>
+                <div class="img-card">
+                    <img src="pic/days/aish/mahabali.jpg" alt="Onam Return">
+                    <div class="img-caption">Mahabali Returns Every Onam</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <div class="cta">
+            <a href="days/thiruvonam.html" class="btn">
+                Celebrate Thiruvonam — Mahabali’s Homecoming! <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3><i class="fas fa-sun"></i> OnamPedia</h3>
+                <p>Your joyful guide to Kerala's grand harvest festival!</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <a href="index.html#days">10 Days of Onam</a>
+                <a href="sadhya.html">Sadhya Recipes</a>
+                <a href="history.html">History</a>
+                <a href="events.html">Events</a>
+            </div>
+            <div class="footer-col">
+                <h3>Learn</h3>
+                <a href="legend.html">Mahabali Legend</a>
+                <a href="significance.html">Why We Celebrate</a>
+                <a href="faq.html">FAQs</a>
+                <a href="blog.html">Blog</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 OnamPedia • Made with <i class="fas fa-heart"></i> and Onam joy!
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const nav = document.querySelector('.nav-links');
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+            nav.style.flexDirection = 'column';
+            nav.style.position = 'absolute';
+            nav.style.top = '100%';
+            nav.style.left = 0;
+            nav.style.width = '100%';
+            nav.style.background = 'white';
+            nav.style.padding = '1.5rem 0';
+            nav.style.boxShadow = '0 10px 30px rgba(255,159,28,0.2)';
+        });
+    </script>
+</body>
+</html>
